@@ -1,0 +1,4941 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="鑫通机械外贸与产品知识考核">
+  <title>外贸与产品知识考核</title>
+  <style>
+    :root {
+      --bg: #f2f5f3;
+      --surface: #ffffff;
+      --surface-soft: #f7f8f5;
+      --ink: #17272a;
+      --ink-soft: #536468;
+      --line: #d8e0dd;
+      --line-strong: #bdccc7;
+      --primary: #146b68;
+      --primary-dark: #0d514f;
+      --primary-soft: #e8f2f0;
+      --amber: #c98720;
+      --amber-soft: #fbf0dc;
+      --success: #2e7655;
+      --success-soft: #e9f4ee;
+      --danger: #b94f43;
+      --danger-soft: #faecea;
+      --shadow: 0 14px 36px rgba(23, 39, 42, 0.08);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      color-scheme: light;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(rgba(20, 107, 104, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(20, 107, 104, 0.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "Aptos", "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid rgba(20, 107, 104, 0.24);
+      outline-offset: 3px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .site-shell {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 20px 0 36px;
+    }
+
+    .topbar {
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .brand-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .brand-copy strong {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .brand-copy span {
+      color: var(--ink-soft);
+      font-size: 11px;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .best-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 34px;
+      padding: 0 11px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .icon-button,
+    .text-button,
+    .btn,
+    .segment-button,
+    .option {
+      border: 0;
+      cursor: pointer;
+    }
+
+    .icon-button {
+      width: 34px;
+      height: 34px;
+      display: inline-grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--ink-soft);
+    }
+
+    .icon-button:hover {
+      border-color: var(--line-strong);
+      color: var(--ink);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 276px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: #10191b;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 58%;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(8, 18, 20, 0.9) 0%, rgba(8, 18, 20, 0.72) 47%, rgba(8, 18, 20, 0.2) 100%),
+        linear-gradient(0deg, rgba(8, 18, 20, 0.42), rgba(8, 18, 20, 0.08));
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      width: min(720px, 78%);
+      min-height: 276px;
+      padding: 38px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #ffffff;
+    }
+
+    .eyebrow {
+      color: #e9c783;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 8px 0 10px;
+      max-width: 620px;
+      font-size: 40px;
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+    }
+
+    .hero-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .hero-metric {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 12px;
+    }
+
+    .hero-metric strong {
+      color: #ffffff;
+      font-size: 20px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .setup-panel {
+      margin-top: 18px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: 0 8px 24px rgba(23, 39, 42, 0.04);
+    }
+
+    .setup-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 21px;
+    }
+
+    .setup-header h2,
+    .section-title {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .setup-header p,
+    .section-note {
+      margin: 4px 0 0;
+      color: var(--ink-soft);
+      font-size: 12px;
+    }
+
+    .control-stack {
+      display: grid;
+      grid-template-columns: minmax(0, 1.8fr) minmax(260px, 1fr);
+      gap: 22px;
+      align-items: end;
+    }
+
+    .control-label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+      padding: 5px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface-soft);
+    }
+
+    .segment-button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 5px;
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .segment-button:hover {
+      color: var(--ink);
+    }
+
+    .segment-button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--primary-dark);
+      box-shadow: 0 1px 5px rgba(23, 39, 42, 0.08);
+    }
+
+    .count-control {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      padding: 5px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface-soft);
+    }
+
+    .count-button {
+      min-height: 48px;
+      padding: 8px 12px;
+      border: 0;
+      border-radius: 5px;
+      background: transparent;
+      color: var(--ink-soft);
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .count-button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--primary-dark);
+      box-shadow: 0 1px 5px rgba(23, 39, 42, 0.08);
+    }
+
+    .setup-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 22px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .selection-summary {
+      color: var(--ink-soft);
+      font-size: 12px;
+    }
+
+    .selection-summary strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .btn {
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 17px;
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .btn-primary {
+      min-height: 46px;
+      padding: 0 22px;
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-primary:disabled {
+      background: #a8b7b4;
+      cursor: not-allowed;
+    }
+
+    .quiz-shell {
+      margin-top: 4px;
+    }
+
+    .quiz-topline {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .text-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 0;
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .quiz-meta {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meta-chip {
+      min-height: 30px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink-soft);
+    }
+
+    .meta-chip.strong {
+      border-color: rgba(20, 107, 104, 0.22);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .progress {
+      height: 6px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: #dce5e1;
+    }
+
+    .progress-bar {
+      width: 0;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--primary);
+      transition: width 180ms ease;
+    }
+
+    .question-surface {
+      margin-top: 18px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .question-kicker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .question-kicker::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background: var(--amber);
+    }
+
+    .question-title {
+      margin: 0;
+      max-width: 900px;
+      font-size: 24px;
+      line-height: 1.42;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .options {
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .answer-form {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 10px;
+      align-items: end;
+      margin-top: 24px;
+    }
+
+    .answer-field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .answer-field label {
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .answer-input-wrap {
+      display: flex;
+      align-items: center;
+      min-height: 54px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .answer-input {
+      width: 100%;
+      min-width: 0;
+      height: 52px;
+      padding: 0 15px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      font-size: 17px;
+      outline: 0;
+    }
+
+    textarea.answer-input {
+      min-height: 132px;
+      height: auto;
+      padding-top: 13px;
+      padding-bottom: 13px;
+      line-height: 1.55;
+      resize: vertical;
+    }
+
+    .answer-input-wrap.is-textarea {
+      align-items: stretch;
+    }
+
+    .answer-input:focus {
+      box-shadow: inset 0 0 0 2px rgba(20, 107, 104, 0.18);
+    }
+
+    .answer-unit {
+      flex: none;
+      padding: 0 14px;
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .answer-input-wrap.is-correct {
+      border-color: var(--success);
+      background: var(--success-soft);
+    }
+
+    .answer-input-wrap.is-wrong {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .submit-answer {
+      min-width: 118px;
+      min-height: 54px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: 6px;
+      background: var(--primary);
+      color: #ffffff;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .submit-answer:hover {
+      background: var(--primary-dark);
+    }
+
+    .submit-answer:disabled {
+      background: #a8b7b4;
+      cursor: not-allowed;
+    }
+
+    .option {
+      width: 100%;
+      min-height: 58px;
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--ink);
+      text-align: left;
+    }
+
+    .option:hover:not(:disabled) {
+      border-color: var(--line-strong);
+      background: var(--surface-soft);
+    }
+
+    .option:disabled {
+      cursor: default;
+    }
+
+    .option-letter {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: var(--surface-soft);
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .option-text {
+      font-size: 14px;
+      line-height: 1.48;
+    }
+
+    .option-status {
+      color: var(--ink-soft);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .option.is-correct {
+      border-color: var(--success);
+      background: var(--success-soft);
+    }
+
+    .option.is-correct .option-letter {
+      border-color: var(--success);
+      background: var(--success);
+      color: #ffffff;
+    }
+
+    .option.is-correct .option-status {
+      color: var(--success);
+    }
+
+    .option.is-wrong {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .option.is-wrong .option-letter {
+      border-color: var(--danger);
+      background: var(--danger);
+      color: #ffffff;
+    }
+
+    .option.is-wrong .option-status {
+      color: var(--danger);
+    }
+
+    .feedback {
+      margin-top: 16px;
+      padding: 15px 16px;
+      border-left: 3px solid var(--amber);
+      background: var(--surface-soft);
+    }
+
+    .feedback strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+
+    .feedback p {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+
+    .question-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 22px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .answer-hint {
+      color: var(--ink-soft);
+      font-size: 12px;
+    }
+
+    .result-shell {
+      display: grid;
+      gap: 18px;
+    }
+
+    .result-summary {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: center;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .result-summary h2 {
+      margin: 7px 0 6px;
+      font-size: 30px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    .result-summary p {
+      margin: 0;
+      max-width: 680px;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+
+    .score-block {
+      min-width: 168px;
+      padding: 16px 20px;
+      border-left: 3px solid var(--primary);
+      background: var(--primary-soft);
+      text-align: right;
+    }
+
+    .score-block strong {
+      display: block;
+      color: var(--primary-dark);
+      font-size: 44px;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-block span {
+      display: block;
+      margin-top: 8px;
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .result-actions .btn:not(.btn-primary) {
+      border: 1px solid var(--line);
+    }
+
+    .result-panel {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .result-panel-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .breakdown-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .breakdown-row {
+      display: grid;
+      grid-template-columns: 110px minmax(0, 1fr) 54px;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .breakdown-label {
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .breakdown-track {
+      height: 8px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: #e6ece9;
+    }
+
+    .breakdown-fill {
+      height: 100%;
+      border-radius: inherit;
+      background: var(--primary);
+    }
+
+    .breakdown-value {
+      color: var(--ink-soft);
+      font-size: 12px;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .review-list {
+      display: grid;
+      gap: 0;
+    }
+
+    .review-item {
+      padding: 17px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .review-item:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .review-question {
+      margin: 0 0 9px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .review-answer {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 20px;
+      color: var(--ink-soft);
+      font-size: 12px;
+    }
+
+    .review-answer strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .review-explanation {
+      margin: 10px 0 0;
+      color: var(--ink-soft);
+      font-size: 12px;
+    }
+
+    .empty-review {
+      padding: 14px 0 2px;
+      color: var(--success);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .page-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 26px;
+      padding: 18px 2px 0;
+      border-top: 1px solid rgba(83, 100, 104, 0.18);
+      color: var(--ink-soft);
+      font-size: 11px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 820px) {
+      .site-shell {
+        width: min(100% - 24px, 760px);
+        padding-top: 12px;
+      }
+
+      .hero-content {
+        width: 88%;
+        padding: 30px 26px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .control-stack {
+        grid-template-columns: 1fr;
+      }
+
+      .segmented {
+        grid-template-columns: 1fr;
+      }
+
+      .segment-button {
+        justify-content: flex-start;
+      }
+
+      .question-surface,
+      .setup-panel,
+      .result-summary,
+      .result-panel {
+        padding: 20px;
+      }
+
+      .question-title {
+        font-size: 21px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar {
+        align-items: flex-start;
+      }
+
+      .brand-copy span {
+        display: none;
+      }
+
+      .best-badge {
+        display: none;
+      }
+
+      .hero {
+        min-height: 240px;
+      }
+
+      .hero-content {
+        width: 100%;
+        min-height: 240px;
+        padding: 26px 20px;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .hero p {
+        font-size: 12px;
+      }
+
+      .hero-metrics {
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .hero-metric strong {
+        font-size: 17px;
+      }
+
+      .setup-header,
+      .setup-footer,
+      .quiz-topline,
+      .question-footer,
+      .result-summary,
+      .result-panel-header,
+      .page-footer {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .setup-header {
+        display: flex;
+      }
+
+      .setup-footer,
+      .question-footer,
+      .result-summary {
+        display: flex;
+      }
+
+      .setup-footer .btn-primary,
+      .question-footer .btn-primary {
+        width: 100%;
+      }
+
+      .quiz-meta {
+        justify-content: flex-start;
+      }
+
+      .option {
+        grid-template-columns: 30px minmax(0, 1fr);
+      }
+
+      .answer-form {
+        grid-template-columns: 1fr;
+      }
+
+      .submit-answer {
+        width: 100%;
+      }
+
+      .option-status {
+        grid-column: 2;
+        margin-top: -5px;
+      }
+
+      .score-block {
+        min-width: 0;
+        text-align: left;
+      }
+
+      .score-block strong {
+        font-size: 38px;
+      }
+
+      .breakdown-row {
+        grid-template-columns: 88px minmax(0, 1fr) 46px;
+        gap: 8px;
+      }
+
+      .review-answer {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="鑫通机械国际业务训练">
+        <span class="brand-mark">XT</span>
+        <span class="brand-copy">
+          <strong>鑫通机械</strong>
+          <span>国际业务训练</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <span class="best-badge" id="bestBadge" aria-live="polite">最佳成绩 --</span>
+        <button class="icon-button" id="resetHistoryBtn" type="button" aria-label="清除最佳成绩">
+          <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="startScreen">
+        <div class="hero">
+          <img class="hero-image" src="assets/equipment-flatrack.png" alt="鑫通机械井下设备装船作业">
+          <div class="hero-content">
+            <div class="eyebrow">TRADE &amp; EQUIPMENT ASSESSMENT</div>
+            <h1>外贸与产品知识考核</h1>
+            <p>检验国际贸易术语、支付单证、物流跟单，以及鑫通产品系列、技术参数和关键部件。</p>
+            <div class="hero-metrics" aria-label="题库统计">
+              <div class="hero-metric"><strong id="tradeCount">0</strong><span>外贸题</span></div>
+              <div class="hero-metric"><strong id="productCount">0</strong><span>产品题</span></div>
+              <div class="hero-metric"><strong id="totalCount">0</strong><span>总题量</span></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="setup-panel" aria-labelledby="setupTitle">
+          <div class="setup-header">
+            <div>
+              <h2 id="setupTitle">选择考核范围</h2>
+              <p id="poolNote">综合模式按外贸与产品各半抽取题目。</p>
+            </div>
+          </div>
+
+          <div class="control-stack">
+            <div>
+              <span class="control-label" id="modeLabel">考核类别</span>
+              <div class="segmented" role="group" aria-labelledby="modeLabel">
+                <button class="segment-button" data-mode="all" type="button" aria-pressed="true">
+                  <i data-lucide="clipboard-check" aria-hidden="true"></i>
+                  综合考核
+                </button>
+                <button class="segment-button" data-mode="trade" type="button" aria-pressed="false">
+                  <i data-lucide="globe-2" aria-hidden="true"></i>
+                  外贸知识
+                </button>
+                <button class="segment-button" data-mode="product" type="button" aria-pressed="false">
+                  <i data-lucide="wrench" aria-hidden="true"></i>
+                  鑫通产品
+                </button>
+                <button class="segment-button" data-mode="development" type="button" aria-pressed="false">
+                  <i data-lucide="construction" aria-hidden="true"></i>
+                  掘进钻车
+                </button>
+                <button class="segment-button" data-mode="mining" type="button" aria-pressed="false">
+                  <i data-lucide="drill" aria-hidden="true"></i>
+                  采矿台车
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-label" id="countLabel">题目数量</span>
+              <div class="count-control" role="group" aria-labelledby="countLabel">
+                <button class="count-button" data-count="10" type="button" aria-pressed="false">10 题</button>
+                <button class="count-button" data-count="20" type="button" aria-pressed="true">20 题</button>
+                <button class="count-button" data-count="30" type="button" aria-pressed="false">30 题</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="setup-footer">
+            <div class="selection-summary" id="selectionSummary">综合考核 · 20 题 · 外贸与产品各 10 题</div>
+            <button class="btn btn-primary" id="startBtn" type="button">
+              <i data-lucide="play" aria-hidden="true"></i>
+              开始考核
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <section class="quiz-shell" id="quizScreen" hidden>
+        <div class="quiz-topline">
+          <button class="text-button" id="quitBtn" type="button">
+            <i data-lucide="x" aria-hidden="true"></i>
+            退出考核
+          </button>
+          <div class="quiz-meta">
+            <span class="meta-chip" id="moduleChip">贸易术语</span>
+            <span class="meta-chip" id="questionCounter">1 / 20</span>
+            <span class="meta-chip strong" id="scoreBadge" aria-live="polite">0 分</span>
+          </div>
+        </div>
+
+        <div class="progress" role="progressbar" id="progressTrack" aria-label="答题进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <section class="question-surface" aria-labelledby="questionTitle">
+          <div class="question-kicker" id="categoryLabel">外贸知识</div>
+          <h2 class="question-title" id="questionTitle"></h2>
+          <div class="options" id="options" role="group" aria-labelledby="questionTitle"></div>
+          <div class="feedback" id="feedback" hidden aria-live="polite">
+            <strong id="feedbackTitle"></strong>
+            <p id="feedbackText"></p>
+          </div>
+          <div class="question-footer">
+            <span class="answer-hint" id="answerHint">选择答案后显示解析</span>
+            <button class="btn btn-primary" id="nextBtn" type="button" disabled>
+              下一题
+              <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <section class="result-shell" id="resultsScreen" hidden>
+        <div class="result-summary">
+          <div>
+            <div class="eyebrow">ASSESSMENT RESULT</div>
+            <h2 id="resultTitle">考核完成</h2>
+            <p id="resultSummary"></p>
+          </div>
+          <div class="score-block">
+            <strong id="resultPercent">0%</strong>
+            <span id="resultScore">0 / 20</span>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button class="btn btn-primary" id="retryBtn" type="button">
+            <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+            重新考核
+          </button>
+          <button class="btn" id="changeModeBtn" type="button">
+            <i data-lucide="settings-2" aria-hidden="true"></i>
+            更换范围
+          </button>
+        </div>
+
+        <section class="result-panel" aria-labelledby="breakdownTitle">
+          <div class="result-panel-header">
+            <h2 class="section-title" id="breakdownTitle">模块得分</h2>
+          </div>
+          <div class="breakdown-list" id="breakdownList"></div>
+        </section>
+
+        <section class="result-panel" aria-labelledby="reviewTitle">
+          <div class="result-panel-header">
+            <h2 class="section-title" id="reviewTitle">错题复盘</h2>
+            <span class="section-note" id="reviewCount"></span>
+          </div>
+          <div class="review-list" id="reviewList"></div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>鑫通机械 · 国际事业部内部训练</span>
+      <span>Incoterms® 2020 · 产品与实务</span>
+    </footer>
+  </div>
+
+  <script>
+    const questionBank = [
+      {
+        id: "trade-01",
+        category: "trade",
+        module: "贸易术语",
+        question: "Incoterms® 2020 主要规定什么？",
+        options: [
+          "货物所有权何时转移",
+          "买卖双方的交货、风险、费用和责任",
+          "付款方式和银行费用",
+          "产品质量和质保期限"
+        ],
+        answer: "买卖双方的交货、风险、费用和责任",
+        explanation: "Incoterms 管交货、风险、费用和责任，不管付款、所有权和质保。"
+      },
+      {
+        id: "trade-02",
+        category: "trade",
+        module: "贸易术语",
+        question: "EXW 条件下，出口清关通常由谁负责？",
+        options: ["卖方", "买方", "船公司", "目的港代理"],
+        answer: "买方",
+        explanation: "EXW 卖方在工厂或仓库交货，买方承担提货、出口清关和后续物流。"
+      },
+      {
+        id: "trade-03",
+        category: "trade",
+        module: "贸易术语",
+        question: "FCA 的风险通常在什么时点转移？",
+        options: [
+          "货物装上船时",
+          "货物到目的港时",
+          "货物交给买方指定的承运人时",
+          "进口清关完成时"
+        ],
+        answer: "货物交给买方指定的承运人时",
+        explanation: "FCA 在指定地点把货交给买方指定的承运人时完成交货。"
+      },
+      {
+        id: "trade-04",
+        category: "trade",
+        module: "贸易术语",
+        question: "FOB 适用于哪种运输方式？",
+        options: ["任何运输方式", "仅空运", "海运或内河运输", "仅铁路运输"],
+        answer: "海运或内河运输",
+        explanation: "FOB、CFR、CIF 都只适用于海运或内河运输。"
+      },
+      {
+        id: "trade-05",
+        category: "trade",
+        module: "贸易术语",
+        question: "FOB 的风险在什么时点转移？",
+        options: [
+          "货物装上船时",
+          "货物到目的港时",
+          "买方付款时",
+          "进口清关完成时"
+        ],
+        answer: "货物装上船时",
+        explanation: "FOB 下货物在装运港装上船时，风险由卖方转移给买方。"
+      },
+      {
+        id: "trade-06",
+        category: "trade",
+        module: "贸易术语",
+        question: "CFR 的基础价格公式是哪一个？",
+        options: [
+          "FOB + 海运费",
+          "FOB + 保险费",
+          "CIF + 进口关税",
+          "EXW + 目的港费用"
+        ],
+        answer: "FOB + 海运费",
+        explanation: "CFR 等于 FOB 加上海运费。"
+      },
+      {
+        id: "trade-07",
+        category: "trade",
+        module: "贸易术语",
+        question: "CIF 的风险在什么时点转移？",
+        options: [
+          "货物到目的港时",
+          "货物装上船时",
+          "买方付款时",
+          "卸货完成时"
+        ],
+        answer: "货物装上船时",
+        explanation: "CIF 卖方支付海运费和保险，但风险仍在装运港货物装上船时转移。"
+      },
+      {
+        id: "trade-08",
+        category: "trade",
+        module: "贸易术语",
+        question: "按 110% 投保加成计算 CIF，正确公式是哪一个？",
+        options: [
+          "CIF = FOB + 海运费 × 1.10",
+          "CIF = (FOB + 海运费) ÷ (1 - 保险费率 × 1.10)",
+          "CIF = FOB × 保险费率",
+          "CIF = CFR + 进口关税"
+        ],
+        answer: "CIF = (FOB + 海运费) ÷ (1 - 保险费率 × 1.10)",
+        explanation: "保险费以 CIF 金额为基础计算，因此 CIF 需要用倒推公式。"
+      },
+      {
+        id: "trade-09",
+        category: "trade",
+        module: "贸易术语",
+        question: "保险费的计算公式是哪一个？",
+        options: [
+          "保险费 = FOB × 保险费率",
+          "保险费 = CIF × 投保加成率 × 保险费率",
+          "保险费 = CFR × 进口税率",
+          "保险费 = 海运费 × 10%"
+        ],
+        answer: "保险费 = CIF × 投保加成率 × 保险费率",
+        explanation: "保险费以 CIF 货值为基础，再乘以投保加成率和保险费率。"
+      },
+      {
+        id: "trade-10",
+        category: "trade",
+        module: "贸易术语",
+        question: "CIP 与 CIF 的主要区别之一是什么？",
+        options: [
+          "CIP 仅适用于海运",
+          "CIF 适用于任何运输方式",
+          "CIP 适用于任何运输方式",
+          "两者都不包含保险"
+        ],
+        answer: "CIP 适用于任何运输方式",
+        explanation: "CIF 仅适用于海运或内河运输，CIP 适用于任何运输方式。"
+      },
+      {
+        id: "trade-11",
+        category: "trade",
+        module: "贸易术语",
+        question: "DAP 与 DPU 的关键区别是什么？",
+        options: [
+          "DAP 由卖方负责卸货",
+          "DPU 由卖方负责卸货",
+          "DPU 不负责运输",
+          "DAP 必须由卖方缴纳进口税"
+        ],
+        answer: "DPU 由卖方负责卸货",
+        explanation: "DAP 送到指定地点、做好卸货准备；DPU 还要完成卸货。"
+      },
+      {
+        id: "trade-12",
+        category: "trade",
+        module: "贸易术语",
+        question: "DDP 条件下，进口清关和进口税通常由谁负责？",
+        options: ["买方", "卖方", "船公司", "目的港海关"],
+        answer: "卖方",
+        explanation: "DDP 是卖方责任最重的术语，卖方负责进口清关并缴纳进口税。"
+      },
+      {
+        id: "trade-13",
+        category: "trade",
+        module: "贸易术语",
+        question: "已知 CIF、海运费和保险费率，反推 FOB 应使用哪个公式？",
+        options: [
+          "FOB = CIF + 海运费",
+          "FOB = CIF × (1 - 保险费率 × 1.10) - 海运费",
+          "FOB = CIF × 保险费率",
+          "FOB = CFR + 进口税"
+        ],
+        answer: "FOB = CIF × (1 - 保险费率 × 1.10) - 海运费",
+        explanation: "从 CIF 中先剔除保险费，再减去海运费，可还原 FOB。"
+      },
+      {
+        id: "trade-14",
+        category: "trade",
+        module: "贸易术语",
+        question: "FOB、CFR、CIF 三个术语的共同风险点是什么？",
+        options: [
+          "货交第一承运人",
+          "货物装上船",
+          "货物到达目的港",
+          "进口清关完成"
+        ],
+        answer: "货物装上船",
+        explanation: "三者风险都在装运港货物装上船时转移，区别主要在费用和保险责任。"
+      },
+      {
+        id: "trade-15",
+        category: "trade",
+        module: "贸易术语",
+        question: "成本 100，目标毛利率 20%，正确售价是多少？",
+        options: ["120", "125", "110", "80"],
+        answer: "125",
+        explanation: "目标毛利率反推售价：销售价 = 成本 ÷ (1 - 目标毛利率) = 100 ÷ 0.8 = 125。"
+      },
+      {
+        id: "trade-16",
+        category: "trade",
+        module: "支付方式",
+        question: "D/P 与 D/A 的核心区别是什么？",
+        options: [
+          "D/P 是付款后交单，D/A 是承兑后交单",
+          "D/P 是银行担保，D/A 是商业信用",
+          "D/A 比 D/P 更安全",
+          "两者都由开证行付款"
+        ],
+        answer: "D/P 是付款后交单，D/A 是承兑后交单",
+        explanation: "D/P 买方付款后取得单据；D/A 买方承兑汇票后即可取得单据。"
+      },
+      {
+        id: "trade-17",
+        category: "trade",
+        module: "支付方式",
+        question: "信用证付款的核心原则是什么？",
+        options: [
+          "银行审核货物质量",
+          "银行只审核单据是否相符",
+          "买方确认收货后银行付款",
+          "卖方发货后自动付款"
+        ],
+        answer: "银行只审核单据是否相符",
+        explanation: "信用证是纯单据业务，银行只看单据是否符合信用证，不审核货物本身。"
+      },
+      {
+        id: "trade-18",
+        category: "trade",
+        module: "支付方式",
+        question: "客户只说“T/T 付款”时，合同还必须明确什么？",
+        options: [
+          "只需要写 T/T 三个字母",
+          "预付比例、余款金额和付款触发条件",
+          "只要写交货期即可",
+          "只需要约定海运费"
+        ],
+        answer: "预付比例、余款金额和付款触发条件",
+        explanation: "前 T/T 和后 T/T 风险差异很大，必须写清比例、时点和单据释放条件。"
+      },
+      {
+        id: "trade-19",
+        category: "trade",
+        module: "支付方式",
+        question: "下列哪种支付方式对卖方风险最高？",
+        options: ["前 T/T", "即期 L/C", "D/P", "D/A"],
+        answer: "D/A",
+        explanation: "D/A 下买方承兑即可取单，到期不付款时卖方追偿困难。"
+      },
+      {
+        id: "trade-20",
+        category: "trade",
+        module: "单证物流",
+        question: "海运提单最重要的功能之一是什么？",
+        options: [
+          "证明产品质量",
+          "证明承运和提货权利",
+          "替代商业发票",
+          "证明进口关税已缴"
+        ],
+        answer: "证明承运和提货权利",
+        explanation: "提单是海运货物收据、运输合同证明和提货凭证。"
+      },
+      {
+        id: "trade-21",
+        category: "trade",
+        module: "单证物流",
+        question: "“单单一致”通常要求哪些核心单据的关键字段一致？",
+        options: [
+          "合同、发票、装箱单、报关单和提单",
+          "只核对商业发票和装箱单",
+          "只核对信用证和合同",
+          "只核对保险单和产地证"
+        ],
+        answer: "合同、发票、装箱单、报关单和提单",
+        explanation: "合同、发票、装箱单、报关单和提单之间的货描、数量、金额、重量等必须能相互核对。"
+      },
+      {
+        id: "trade-22",
+        category: "trade",
+        module: "单证物流",
+        question: "出口报关资料与目的国清关资料的关系是什么？",
+        options: [
+          "完全相同，可以直接替代",
+          "有交集，但申报对象和用途不同",
+          "出口报关资料一定包含进口许可证",
+          "清关资料不需要商业发票"
+        ],
+        answer: "有交集，但申报对象和用途不同",
+        explanation: "出口报关用于中国海关申报，目的国清关用于进口申报，二者不能直接互相替代。"
+      },
+      {
+        id: "trade-23",
+        category: "trade",
+        module: "单证物流",
+        question: "下列哪组术语只适用于海运或内河运输？",
+        options: ["FCA、CPT、CIP", "FOB、CFR、CIF", "DAP、DPU、DDP", "EXW、FCA、CPT"],
+        answer: "FOB、CFR、CIF",
+        explanation: "FOB、CFR、CIF 只适用于海运或内河运输。"
+      },
+      {
+        id: "trade-24",
+        category: "trade",
+        module: "单证物流",
+        question: "FOB 条件下，海运保险通常由谁安排？",
+        options: ["卖方", "买方", "报关行", "船公司"],
+        answer: "买方",
+        explanation: "FOB 下卖方负责出口清关和装船，海运费和保险通常由买方安排。"
+      },
+      {
+        id: "trade-25",
+        category: "trade",
+        module: "单证物流",
+        question: "从 EXW 推到 FOB，通常不需要加入哪项费用？",
+        options: ["内陆运输", "出口报关单证", "港杂和装船费", "目的港进口关税"],
+        answer: "目的港进口关税",
+        explanation: "FOB 不包含目的港进口关税，进口税通常属于 DDP 等到达类术语的考虑范围。"
+      },
+      {
+        id: "trade-26",
+        category: "trade",
+        module: "单证物流",
+        question: "出口退税申报流程的第一步是什么？",
+        options: [
+          "直接上传离线申报数据包",
+          "查询并核对当月出口报关数据",
+          "先开具出口发票再查报关单",
+          "先去目的国清关"
+        ],
+        answer: "查询并核对当月出口报关数据",
+        explanation: "现有流程先查询、打印并核对当月出口报关数据，再收集资料和开票。"
+      },
+      {
+        id: "product-01",
+        category: "product",
+        module: "产品系列",
+        question: "DD 系列主要对应哪类设备？",
+        options: [
+          "地下矿用液压掘进钻车",
+          "地下矿用液压采矿钻车",
+          "锚杆钻车",
+          "湿喷台车"
+        ],
+        answer: "地下矿用液压掘进钻车",
+        explanation: "DD 系列主要用于巷道掘进炮孔施工。"
+      },
+      {
+        id: "product-02",
+        category: "product",
+        module: "产品系列",
+        question: "DL 系列主要面向什么施工任务？",
+        options: [
+          "中深孔、扇形孔和平行孔采矿",
+          "钢拱架安装",
+          "煤巷截割",
+          "混凝土搅拌运输"
+        ],
+        answer: "中深孔、扇形孔和平行孔采矿",
+        explanation: "DL 是地下矿用液压采矿钻车，主要用于中深孔和长孔。"
+      },
+      {
+        id: "product-03",
+        category: "product",
+        module: "产品系列",
+        question: "DS、DTS 系列主要对应哪类设备？",
+        options: ["掘进钻车", "采矿钻车", "锚杆钻车", "运矿车"],
+        answer: "锚杆钻车",
+        explanation: "DS、DTS 系列属于地下矿用锚杆钻车。"
+      },
+      {
+        id: "product-04",
+        category: "product",
+        module: "产品系列",
+        question: "WJ、WJL 系列主要对应什么设备？",
+        options: ["铲运机", "掘进机", "湿喷台车", "锚索台车"],
+        answer: "铲运机",
+        explanation: "WJ 是地下铲运机，WJL 通常为电动铲运机。"
+      },
+      {
+        id: "product-05",
+        category: "product",
+        module: "产品系列",
+        question: "UK 系列的产品前缀通常代表什么？",
+        options: ["地下运矿车", "煤矿掘进机", "锚杆钻车", "切割天井钻机"],
+        answer: "地下运矿车",
+        explanation: "UK 系列是地下运矿车，数字通常对应吨位等级。"
+      },
+      {
+        id: "product-06",
+        category: "product",
+        module: "产品系列",
+        question: "ZWY 系列通常被称为什么设备？",
+        options: ["履带式挖掘装载机，俗称扒渣机", "湿喷台车", "锚索台车", "矿用卡车"],
+        answer: "履带式挖掘装载机，俗称扒渣机",
+        explanation: "ZWY 为履带式挖掘装载机，通过扒臂和输送机构完成装岩出渣。"
+      },
+      {
+        id: "product-07",
+        category: "product",
+        module: "产品系列",
+        question: "HP 系列主要对应什么设备？",
+        options: ["湿喷台车", "掘进钻车", "锚杆钻车", "运矿车"],
+        answer: "湿喷台车",
+        explanation: "HP 系列主要用于湿喷混凝土支护。"
+      },
+      {
+        id: "product-08",
+        category: "product",
+        module: "产品系列",
+        question: "EBZ 系列主要对应什么设备？",
+        options: ["悬臂式掘进机", "铲运机", "混凝土搅拌运输车", "潜孔钻机"],
+        answer: "悬臂式掘进机",
+        explanation: "EBZ 是煤矿悬臂式掘进机系列。"
+      },
+      {
+        id: "product-09",
+        category: "product",
+        module: "产品系列",
+        question: "EBZxxxM-2 型号中的 M 通常表示什么？",
+        options: ["掘锚一体", "电动", "防爆", "潜孔"],
+        answer: "掘锚一体",
+        explanation: "EBZxxxM-2 属于掘锚机，核心是掘进和锚护配套。"
+      },
+      {
+        id: "product-10",
+        category: "product",
+        module: "产品系列",
+        question: "CMMD 系列通常指哪类设备？",
+        options: ["煤矿单轨液压锚杆钻车", "地下运矿车", "湿喷台车", "切割天井钻机"],
+        answer: "煤矿单轨液压锚杆钻车",
+        explanation: "CMMD 是煤矿用单轨液压锚杆钻车。"
+      },
+      {
+        id: "product-11",
+        category: "product",
+        module: "产品系列",
+        question: "ATM 系列主要对应什么设备？",
+        options: ["切割天井钻机", "锚杆钻车", "铲运机", "掘进钻车"],
+        answer: "切割天井钻机",
+        explanation: "ATM 是切割天井钻机，用于天井、切割井等施工。"
+      },
+      {
+        id: "product-12",
+        category: "product",
+        module: "产品系列",
+        question: "Z20E 中的 E 通常表示什么？",
+        options: ["智能或电脑型", "电动铲运", "防爆型", "加长型"],
+        answer: "智能或电脑型",
+        explanation: "Z20、Z20B、Z20E 中，Z20E 为智能或电脑控制型。"
+      },
+      {
+        id: "product-13",
+        category: "product",
+        module: "产品参数",
+        question: "DD10 的典型适用断面范围是哪一项？",
+        options: [
+          "1.9 × 1.9 至 3 × 3 m",
+          "3 × 3 至 6 × 6 m",
+          "4.5 × 4.5 至 8.6 × 6.8 m",
+          "2.8 × 2.8 至 4.3 × 4.3 m"
+        ],
+        answer: "1.9 × 1.9 至 3 × 3 m",
+        explanation: "DD10 是紧凑型掘进钻车，典型断面为 1.9 × 1.9 至 3 × 3 m。"
+      },
+      {
+        id: "product-14",
+        category: "product",
+        module: "产品参数",
+        question: "DD42 的突出配置特点是什么？",
+        options: ["双臂和两套独立液压凿岩系统", "单臂小型掘进", "仅用于锚索", "仅用于煤矿修复"],
+        answer: "双臂和两套独立液压凿岩系统",
+        explanation: "DD42 面向大断面，采用双臂和两套独立液压凿岩系统。"
+      },
+      {
+        id: "product-15",
+        category: "product",
+        module: "产品参数",
+        question: "DL52-i 的最大孔深能力约为多少？",
+        options: ["20 m", "30 m", "45 m", "超过 54 m"],
+        answer: "超过 54 m",
+        explanation: "DL52-i 可施工 90-115 mm 孔径，最大孔深超过 54 m。"
+      },
+      {
+        id: "product-16",
+        category: "product",
+        module: "产品参数",
+        question: "DL31 的最大孔深约为多少？",
+        options: ["20 m", "30 m", "45 m", "60 m"],
+        answer: "45 m",
+        explanation: "DL31 典型孔径 64-102 mm，最大孔深约 45 m。"
+      },
+      {
+        id: "product-17",
+        category: "product",
+        module: "产品参数",
+        question: "DS31 相对 DS21 增加了哪些典型配置？",
+        options: ["杆库和挂网机械手", "切割天井机构", "混凝土搅拌筒", "潜孔锤"],
+        answer: "杆库和挂网机械手",
+        explanation: "DS31 适合更成熟的中大型机械化锚护，可配杆库和挂网机械手。"
+      },
+      {
+        id: "product-18",
+        category: "product",
+        module: "产品参数",
+        question: "MS4 主要面向什么施工任务？",
+        options: ["锚索安装和注浆", "巷道掘进", "矿岩装载", "混凝土喷射"],
+        answer: "锚索安装和注浆",
+        explanation: "MS4 面向锚索安装、注浆，并配有吊篮和注浆系统。"
+      },
+      {
+        id: "product-19",
+        category: "product",
+        module: "结构部件",
+        question: "LHD 中的三个字母分别代表什么？",
+        options: ["Load-Haul-Dump", "Long-Hole-Drill", "Lift-Haul-Deliver", "Low-Height-Drive"],
+        answer: "Load-Haul-Dump",
+        explanation: "LHD 是装载、运输、卸载一体机。"
+      },
+      {
+        id: "product-20",
+        category: "product",
+        module: "结构部件",
+        question: "液压凿岩机的核心工作功能是什么？",
+        options: [
+          "产生冲击、回转并带动钎具破岩",
+          "只负责设备行走",
+          "只负责喷射混凝土",
+          "只负责电气控制"
+        ],
+        answer: "产生冲击、回转并带动钎具破岩",
+        explanation: "凿岩机是凿岩设备的核心执行器，负责冲击和回转。"
+      },
+      {
+        id: "product-21",
+        category: "product",
+        module: "结构部件",
+        question: "推进梁的主要作用是什么？",
+        options: [
+          "给凿岩机提供推进和退回轨道",
+          "储存液压油",
+          "负责发动机散热",
+          "安装矿用卡车车厢"
+        ],
+        answer: "给凿岩机提供推进和退回轨道",
+        explanation: "推进梁引导凿岩机沿设定方向推进和退回，并影响钻孔深度。"
+      },
+      {
+        id: "product-22",
+        category: "product",
+        module: "结构部件",
+        question: "A18D/L 凿岩机的常见冲击功率是多少？",
+        options: ["14 kW", "18 kW", "22 kW", "33 kW"],
+        answer: "18 kW",
+        explanation: "A18D/L 为 18 kW 凿岩机，常见孔径 33-76 mm。"
+      },
+      {
+        id: "product-23",
+        category: "product",
+        module: "结构部件",
+        question: "1 bar 等于多少 MPa？",
+        options: ["0.01 MPa", "0.1 MPa", "1 MPa", "10 MPa"],
+        answer: "0.1 MPa",
+        explanation: "常用换算：1 bar = 0.1 MPa。"
+      },
+      {
+        id: "product-24",
+        category: "product",
+        module: "产品参数",
+        question: "湿喷台车选型时，哪组参数最关键？",
+        options: [
+          "喷射排量、喷射高度、泵送压力和速凝剂输出",
+          "仅看整机颜色",
+          "仅看发动机品牌",
+          "只看运输车辆轴距"
+        ],
+        answer: "喷射排量、喷射高度、泵送压力和速凝剂输出",
+        explanation: "湿喷能力由排量、喷射范围、泵送压力、速凝剂和空压机配置共同决定。"
+      },
+      {
+        id: "product-25",
+        category: "product",
+        module: "产品系列",
+        question: "鑫通产品体系可以按哪三个层次理解？",
+        options: [
+          "底盘平台、作业功能模块、场景方案",
+          "销售、财务、生产",
+          "海运、空运、铁路",
+          "合同、发票、提单"
+        ],
+        answer: "底盘平台、作业功能模块、场景方案",
+        explanation: "底层是底盘与执行器平台，中层是作业模块，上层是矿山、隧道、煤矿等场景方案。"
+      },
+      {
+        id: "product-26",
+        category: "product",
+        module: "产品系列",
+        question: "电脑掘进钻车的主要能力不包括哪一项？",
+        options: [
+          "自动定位和臂架姿态调整",
+          "图形化孔位和角度显示",
+          "记录爆破孔参数",
+          "代替买方完成目的国清关"
+        ],
+        answer: "代替买方完成目的国清关",
+        explanation: "电脑掘进钻车负责自动定位、布孔、钻孔和数据记录，不承担贸易清关。"
+      },
+      {
+        id: "trade-27",
+        category: "trade",
+        module: "贸易术语",
+        type: "calc",
+        difficulty: "advanced",
+        question: "FOB 为 100,000 美元，海运费 5,000 美元，保险费率 0.30%，投保加成 110%。CIF 应为多少美元？",
+        answer: "105347.65",
+        answerLabel: "105,347.65 美元",
+        aliases: ["105347.65"],
+        numeric: true,
+        tolerance: 1,
+        unit: "美元",
+        placeholder: "输入 CIF 金额",
+        explanation: "CIF = 105,000 ÷ (1 - 0.003 × 1.10) ≈ 105,347.65 美元。"
+      },
+      {
+        id: "trade-28",
+        category: "trade",
+        module: "贸易术语",
+        type: "calc",
+        difficulty: "advanced",
+        question: "CIF 为 105,347.65 美元，保险费率 0.30%，投保加成 110%。保险费约为多少美元？",
+        answer: "347.65",
+        answerLabel: "347.65 美元",
+        aliases: ["347.65"],
+        numeric: true,
+        tolerance: 1,
+        unit: "美元",
+        placeholder: "输入保险费",
+        explanation: "保险费 = CIF × 1.10 × 保险费率 = 105,347.65 × 1.10 × 0.003 ≈ 347.65 美元。"
+      },
+      {
+        id: "trade-29",
+        category: "trade",
+        module: "贸易术语",
+        type: "calc",
+        difficulty: "advanced",
+        question: "CIF 为 105,347.65 美元，海运费 5,000 美元，保险费率 0.30%，投保加成 110%。反推 FOB 约为多少美元？",
+        answer: "100000",
+        answerLabel: "100,000 美元",
+        aliases: ["100000"],
+        numeric: true,
+        tolerance: 5,
+        unit: "美元",
+        placeholder: "输入 FOB 金额",
+        explanation: "FOB = CIF × (1 - 0.003 × 1.10) - 5,000 ≈ 100,000 美元。"
+      },
+      {
+        id: "trade-30",
+        category: "trade",
+        module: "报价计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "成本为 860 美元，目标毛利率为 25%。目标销售价应为多少美元？",
+        answer: "1146.67",
+        answerLabel: "1,146.67 美元",
+        aliases: ["1146.67"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "美元",
+        placeholder: "输入目标售价",
+        explanation: "销售价 = 成本 ÷ (1 - 目标毛利率) = 860 ÷ 0.75 ≈ 1,146.67 美元。"
+      },
+      {
+        id: "trade-31",
+        category: "trade",
+        module: "报价计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "销售价为 150,000 美元，成本为 120,000 美元。毛利率是多少？",
+        answer: "20",
+        answerLabel: "20%",
+        aliases: ["20", "20%"],
+        numeric: true,
+        tolerance: 0.2,
+        unit: "%",
+        placeholder: "输入百分比数值",
+        explanation: "毛利率 = (150,000 - 120,000) ÷ 150,000 × 100% = 20%。"
+      },
+      {
+        id: "trade-32",
+        category: "trade",
+        module: "物流计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "纸箱尺寸 60×50×40 cm，实重 12 kg，体积重系数 6000。计费重量是多少 kg？",
+        answer: "20",
+        answerLabel: "20 kg",
+        aliases: ["20"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kg",
+        placeholder: "输入计费重量",
+        explanation: "体积重 = 60×50×40÷6000 = 20 kg；与实重 12 kg 比较，取较大的 20 kg。"
+      },
+      {
+        id: "trade-33",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "Incoterms® 2020 下，CIP 默认要求卖方安排哪一险别？",
+        answer: "ICC A",
+        answerLabel: "ICC A",
+        aliases: ["ICC A", "ICCA", "Institute Cargo Clauses A"],
+        placeholder: "输入险别",
+        explanation: "CIP 默认要求 ICC A 最高险别；CIF 的最低要求为 ICC C。"
+      },
+      {
+        id: "trade-34",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DAP 与 DPU 中，哪一个术语要求卖方负责卸货？",
+        answer: "DPU",
+        answerLabel: "DPU",
+        aliases: ["DPU", "Delivered at Place Unloaded"],
+        placeholder: "输入贸易术语",
+        explanation: "DPU 要求卖方在指定目的地完成卸货；DAP 只要求做好卸货准备。"
+      },
+      {
+        id: "trade-35",
+        category: "trade",
+        module: "支付方式",
+        type: "fill",
+        difficulty: "advanced",
+        question: "信用证业务中，银行审核的核心对象是什么？",
+        answer: "单据",
+        answerLabel: "单据",
+        aliases: ["单据", "单据相符", "单据是否相符", "documents"],
+        placeholder: "输入审核对象",
+        explanation: "信用证是纯单据业务，银行只审核单据是否符合信用证，不审核货物本身。"
+      },
+      {
+        id: "trade-36",
+        category: "trade",
+        module: "贸易术语",
+        type: "calc",
+        difficulty: "advanced",
+        question: "CFR 为 102,000 美元，海运费为 3,500 美元。FOB 应为多少美元？",
+        answer: "98500",
+        answerLabel: "98,500 美元",
+        aliases: ["98500"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "美元",
+        placeholder: "输入 FOB 金额",
+        explanation: "FOB = CFR - 海运费 = 102,000 - 3,500 = 98,500 美元。"
+      },
+      {
+        id: "trade-37",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "FCA 的风险通常在什么时候转移？",
+        answer: "货交承运人",
+        answerLabel: "货交承运人",
+        aliases: ["货交承运人", "交给承运人", "交付承运人"],
+        placeholder: "输入风险转移点",
+        explanation: "FCA 在指定地点把货物交给买方指定的承运人时转移风险。"
+      },
+      {
+        id: "trade-38",
+        category: "trade",
+        module: "退税流程",
+        type: "fill",
+        difficulty: "advanced",
+        question: "出口退税离线申报数据包最终上传到哪个平台？",
+        answer: "电子税务局",
+        answerLabel: "电子税务局",
+        aliases: ["电子税务局", "电子税务局平台"],
+        placeholder: "输入平台名称",
+        explanation: "现有流程要求进入电子税务局的“出口退税－离线申报”模块上传数据包。"
+      },
+      {
+        id: "trade-39",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "CIF 的最低投保加成通常是多少？",
+        answer: "110%",
+        answerLabel: "110%",
+        aliases: ["110%", "110", "1.1"],
+        placeholder: "输入投保加成",
+        explanation: "课件和计算公式采用常见 110% 投保加成口径，除非合同另有约定。"
+      },
+      {
+        id: "trade-40",
+        category: "trade",
+        module: "报价计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DAP 成本 80,000 美元，进口清关 1,500 美元，关税 8,000 美元，进口增值税 9,000 美元，合规费用 500 美元。DDP 成本是多少美元？",
+        answer: "99000",
+        answerLabel: "99,000 美元",
+        aliases: ["99000"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "美元",
+        placeholder: "输入 DDP 成本",
+        explanation: "DDP 成本 = 80,000 + 1,500 + 8,000 + 9,000 + 500 = 99,000 美元。"
+      },
+      {
+        id: "trade-41",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "FCA、CPT、CIP 的共同风险转移点是什么？",
+        answer: "货交第一承运人",
+        answerLabel: "货交第一承运人",
+        aliases: ["货交第一承运人", "交给第一承运人", "交承运人"],
+        placeholder: "输入共同风险转移点",
+        explanation: "FCA、CPT、CIP 通常在货物交给第一承运人时转移风险，费用责任依次增加。"
+      },
+      {
+        id: "product-27",
+        category: "product",
+        module: "结构部件",
+        type: "fill",
+        difficulty: "advanced",
+        question: "S14B/D 凿岩机的最大冲击功率是多少 kW？",
+        answer: "14",
+        answerLabel: "14 kW",
+        aliases: ["14", "14kW", "14 kW"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入功率",
+        explanation: "S14B/D 为 14 kW 凿岩机，常用于锚杆钻车。"
+      },
+      {
+        id: "product-28",
+        category: "product",
+        module: "结构部件",
+        type: "fill",
+        difficulty: "advanced",
+        question: "A22D 凿岩机的最大冲击功率是多少 kW？",
+        answer: "22",
+        answerLabel: "22 kW",
+        aliases: ["22", "22kW", "22 kW"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入功率",
+        explanation: "A22D 为 22 kW 凿岩机，在硬岩工况下效率更高。"
+      },
+      {
+        id: "product-29",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "A18D/L 的最大冲击压力为 230 bar，合多少 MPa？",
+        answer: "23",
+        answerLabel: "23 MPa",
+        aliases: ["23"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "MPa",
+        placeholder: "输入压力",
+        explanation: "1 bar = 0.1 MPa，所以 230 bar = 23 MPa。"
+      },
+      {
+        id: "product-30",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "A22D 的最大冲击压力为 250 bar，合多少 MPa？",
+        answer: "25",
+        answerLabel: "25 MPa",
+        aliases: ["25"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "MPa",
+        placeholder: "输入压力",
+        explanation: "250 × 0.1 = 25 MPa。"
+      },
+      {
+        id: "product-31",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "Z20 可选钻杆长度 4305 mm，合多少米？",
+        answer: "4.305",
+        answerLabel: "4.305 m",
+        aliases: ["4.305"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入长度",
+        explanation: "4305 mm ÷ 1000 = 4.305 m。"
+      },
+      {
+        id: "product-32",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "KQDT-125 潜孔钻机的孔径范围是多少 mm？",
+        answer: "120-254",
+        answerLabel: "120-254 mm",
+        aliases: ["120-254", "120~254", "120—254"],
+        placeholder: "输入孔径范围",
+        explanation: "KQDT-125 的孔径范围为 120-254 mm。"
+      },
+      {
+        id: "product-33",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "KQDT-125 潜孔钻机的最大孔深是多少 m？",
+        answer: "100",
+        answerLabel: "100 m",
+        aliases: ["100", "0-100"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入孔深",
+        explanation: "KQDT-125 的孔深范围为 0-100 m。"
+      },
+      {
+        id: "product-34",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "ATM-1000L 的导孔直径是多少 mm？",
+        answer: "280",
+        answerLabel: "280 mm",
+        aliases: ["280", "280mm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入导孔直径",
+        explanation: "ATM-1000L 的导孔直径为 280 mm。"
+      },
+      {
+        id: "product-35",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "ATM-1000L 的正扩孔直径是多少 mm？",
+        answer: "670",
+        answerLabel: "670 mm",
+        aliases: ["670", "670mm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入正扩直径",
+        explanation: "ATM-1000L 的正扩孔直径为 670 mm。"
+      },
+      {
+        id: "product-36",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "ATM-1000L 的反扩孔直径是多少 mm？",
+        answer: "1400",
+        answerLabel: "1,400 mm",
+        aliases: ["1400", "1,400", "1400mm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入反扩直径",
+        explanation: "ATM-1000L 的反扩孔直径为 1,400 mm。"
+      },
+      {
+        id: "product-37",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD42 的整机总重约为多少 t？",
+        answer: "23",
+        answerLabel: "23 t",
+        aliases: ["23", "23t", "23 t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入总重",
+        explanation: "DD42 面向大断面，整机总重约 23 t。"
+      },
+      {
+        id: "product-38",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL52-i 配置的凿岩机功率是多少 kW？",
+        answer: "33",
+        answerLabel: "33 kW",
+        aliases: ["33", "33kW", "33 kW"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入凿岩机功率",
+        explanation: "DL52-i 配置 33 kW 凿岩机，并具备自动换杆能力。"
+      },
+      {
+        id: "product-39",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DS41 锚杆钻车的最大适用断面尺寸是多少？",
+        answer: "7×7",
+        answerLabel: "7 × 7 m",
+        aliases: ["7×7", "7x7", "7*7"],
+        placeholder: "输入断面尺寸",
+        explanation: "DS41 适用断面约 4.5 × 4.5 至 7 × 7 m。"
+      },
+      {
+        id: "product-40",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD20-N 的机宽约为多少 m？",
+        answer: "1.25",
+        answerLabel: "1.25 m",
+        aliases: ["1.25", "1.25m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入机宽",
+        explanation: "DD20-N 是狭小巷道设备，机宽约 1.25 m。"
+      },
+      {
+        id: "product-41",
+        category: "product",
+        module: "结构部件",
+        type: "fill",
+        difficulty: "advanced",
+        question: "S25D/L 凿岩机的最大冲击功率是多少 kW？",
+        answer: "25",
+        answerLabel: "25 kW",
+        aliases: ["25", "25kW", "25 kW"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入功率",
+        explanation: "S25D/L 为 25 kW 凿岩机，用于 Z20E、DW3-180E 等高端机型。"
+      },
+      {
+        id: "trade-42",
+        category: "trade",
+        module: "场景判断",
+        difficulty: "advanced",
+        question: "客户指定承运人，卖方负责出口清关并在国内指定地点交货，货物为集装箱配件。最合适的术语是哪一个？",
+        options: ["FOB", "FCA", "CIF", "DDP"],
+        answer: "FCA",
+        explanation: "FCA 适合集装箱和多式联运，卖方完成出口清关后将货交给买方指定承运人。"
+      },
+      {
+        id: "trade-43",
+        category: "trade",
+        module: "场景判断",
+        difficulty: "advanced",
+        question: "大型设备走海运，卖方支付海运费，但希望风险在装运港货物装上船时转移，且不负责保险。应选择哪个术语？",
+        options: ["CFR", "CIF", "DAP", "DDP"],
+        answer: "CFR",
+        explanation: "CFR 由卖方支付海运费，风险在装运港货物装上船时转移，卖方没有强制投保义务。"
+      },
+      {
+        id: "trade-44",
+        category: "trade",
+        module: "场景判断",
+        difficulty: "advanced",
+        question: "中东新客户首单 12 万美元，要求 D/A 60 天。下列处理最稳妥的是哪一项？",
+        options: [
+          "直接接受，先建立客户关系",
+          "坚持首单高比例预付，余款见提单副本付清或改即期 L/C",
+          "改为 EXW 即可消除收款风险",
+          "改用 D/P 后无需评估客户拒付风险"
+        ],
+        answer: "坚持首单高比例预付，余款见提单副本付清或改即期 L/C",
+        explanation: "新客户、高风险国家和 D/A 组合风险很高，应采用预付、单据控制或银行信用。"
+      },
+      {
+        id: "trade-45",
+        category: "trade",
+        module: "支付方式",
+        difficulty: "advanced",
+        question: "信用证要求提交由买方签发的检验证书，买方不出具证书卖方就无法交单。这类条款通常称为什么？",
+        options: ["软条款", "不符点", "保兑条款", "不可撤销条款"],
+        answer: "软条款",
+        explanation: "使付款取决于买方配合的条款属于软条款，审证时应要求修改或删除。"
+      },
+      {
+        id: "trade-46",
+        category: "trade",
+        module: "单证物流",
+        difficulty: "advanced",
+        question: "关于中国出口报关资料与目的国清关资料，哪项表述正确？",
+        options: [
+          "中国出口报关单可以直接替代目的国进口申报单",
+          "两者有共同单据，但申报对象、用途和核心申报文件不同",
+          "目的国清关不需要商业发票",
+          "出口报关资料一定包含目的国进口许可证"
+        ],
+        answer: "两者有共同单据，但申报对象、用途和核心申报文件不同",
+        explanation: "出口报关用于中国海关出口申报，目的国清关用于进口申报，不能直接互相替代。"
+      },
+      {
+        id: "product-42",
+        category: "product",
+        module: "选型判断",
+        difficulty: "advanced",
+        question: "巷道断面约为 4 m × 4 m 至 6.7 m × 6.5 m，需要单臂全液压掘进钻车。优先考虑哪个型号？",
+        options: ["DD10", "DD20-N", "DD31", "DL52-i"],
+        answer: "DD31",
+        explanation: "DD31 适用断面约 3.5 × 3.5 至 7 × 6.7 m，适合该断面的掘进炮孔施工。"
+      },
+      {
+        id: "product-43",
+        category: "product",
+        module: "选型判断",
+        difficulty: "advanced",
+        question: "需要施工 90-115 mm 孔径、孔深超过 54 m，并要求自动换杆的采矿钻车。应优先选择哪个型号？",
+        options: ["DL05", "DL25", "DL31", "DL52-i"],
+        answer: "DL52-i",
+        explanation: "DL52-i 配 33 kW 凿岩机，孔径 90-115 mm，孔深超过 54 m，并具备自动换杆能力。"
+      },
+      {
+        id: "product-44",
+        category: "product",
+        module: "选型判断",
+        difficulty: "advanced",
+        question: "矿岩松散密度很高时，铲运机选型为什么不能只看斗容？",
+        options: [
+          "因为斗容越大发动机一定越小",
+          "因为相同斗容可能更早达到额定载重",
+          "因为高密度矿岩不需要制动",
+          "因为铲运机只适用于低密度物料"
+        ],
+        answer: "因为相同斗容可能更早达到额定载重",
+        explanation: "高密度矿岩会在斗容未装满时先达到额定载重，因此必须同时核对载重和物料密度。"
+      },
+      {
+        id: "product-45",
+        category: "product",
+        module: "选型判断",
+        difficulty: "advanced",
+        question: "DW2-120 与 DD42 的核心定位差异是什么？",
+        options: [
+          "DW2-120 偏大型隧道双臂加吊篮辅助，DD42 偏矿山巷道双臂掘进",
+          "两者完全相同",
+          "DD42 主要用于锚索注浆",
+          "DW2-120 仅用于煤矿修复"
+        ],
+        answer: "DW2-120 偏大型隧道双臂加吊篮辅助，DD42 偏矿山巷道双臂掘进",
+        explanation: "DW2-120 是隧道双臂凿岩台车并带吊篮臂；DD42 面向矿山大断面巷道双臂掘进。"
+      },
+      {
+        id: "product-46",
+        category: "product",
+        module: "选型判断",
+        difficulty: "advanced",
+        question: "煤矿煤巷要求掘进与锚护平行作业，优先考虑哪类设备？",
+        options: ["EBZ 标准掘进机", "EBZxxxM-2 掘锚机", "WJ 铲运机", "HP 湿喷台车"],
+        answer: "EBZxxxM-2 掘锚机",
+        explanation: "EBZxxxM-2 掘锚机集成掘进和锚护功能，可实现掘进与支护平行作业。"
+      },
+      {
+        id: "trade-47",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "FCA 条件下，卖方需要完成哪一项清关责任？",
+        answer: "出口清关",
+        answerLabel: "出口清关",
+        aliases: ["出口清关", "出口报关"],
+        placeholder: "输入清关责任",
+        explanation: "FCA 卖方负责出口清关，买方安排主运输及后续事宜。"
+      },
+      {
+        id: "trade-48",
+        category: "trade",
+        module: "单证物流",
+        type: "fill",
+        difficulty: "advanced",
+        question: "海运提单、空运单和铁路运单中，通常可作为物权凭证的是哪一种？",
+        answer: "海运提单",
+        answerLabel: "海运提单",
+        aliases: ["海运提单", "提单", "B/L", "Bill of Lading"],
+        placeholder: "输入单证名称",
+        explanation: "海运提单在特定条件下可作为物权凭证；空运单和铁路运单通常不具备同样功能。"
+      },
+      {
+        id: "trade-49",
+        category: "trade",
+        module: "支付方式",
+        type: "fill",
+        difficulty: "advanced",
+        question: "信用证中由买方配合签发的单据导致卖方无法独立交单，这类条款统称为什么？",
+        answer: "软条款",
+        answerLabel: "软条款",
+        aliases: ["软条款", "soft clause"],
+        placeholder: "输入条款类型",
+        explanation: "软条款使付款依赖买方配合，属于审证时的高风险点。"
+      },
+      {
+        id: "trade-50",
+        category: "trade",
+        module: "退税流程",
+        type: "fill",
+        difficulty: "advanced",
+        question: "出口退税资料归档时，商业发票、装箱单和提单等信息应与哪份核心申报数据核对？",
+        answer: "出口报关单",
+        answerLabel: "出口报关单",
+        aliases: ["出口报关单", "报关单"],
+        placeholder: "输入核心申报数据",
+        explanation: "归档和开票应以出口报关数据为核心核对，确保货物品名、数量、金额等一致。"
+      },
+      {
+        id: "trade-51",
+        category: "trade",
+        module: "贸易术语",
+        type: "fill",
+        difficulty: "advanced",
+        question: "CIF 卖方投保的最低压险要求通常对应哪一险别？",
+        answer: "ICC C",
+        answerLabel: "ICC C",
+        aliases: ["ICC C", "ICCC", "Institute Cargo Clauses C"],
+        placeholder: "输入险别",
+        explanation: "CIF 通常按最低险别 ICC C 投保；CIP 的默认要求更高，为 ICC A。"
+      },
+      {
+        id: "product-47",
+        category: "product",
+        module: "结构部件",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DW2-120 的臂架结构由哪些部分组成？",
+        answer: "2个凿岩臂+1个吊篮臂",
+        answerLabel: "2 个凿岩臂 + 1 个吊篮臂",
+        aliases: ["2个凿岩臂+1个吊篮臂", "2+1", "两凿岩臂一吊篮臂"],
+        placeholder: "输入臂架结构",
+        explanation: "DW2-120 配 2 个凿岩臂和 1 个吊篮臂，可辅助装药、排险和挂网。"
+      },
+      {
+        id: "product-48",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "Z20 系列的覆盖面积是多少 m²？",
+        answer: "180",
+        answerLabel: "180 m²",
+        aliases: ["180", "180m2", "180 m²"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入覆盖面积",
+        explanation: "Z20 系列覆盖面积为 180 m²。"
+      },
+      {
+        id: "product-49",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "HP5-4016 湿喷台车的理论排量是多少 m³/h？",
+        answer: "40",
+        answerLabel: "40 m³/h",
+        aliases: ["40", "40m3/h", "40 m³/h"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³/h",
+        placeholder: "输入理论排量",
+        explanation: "HP5-4016 和 HP3-4015 的理论排量均为 40 m³/h。"
+      },
+      {
+        id: "product-50",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "ZWY-180/90L 履带式挖掘装载机的装载能力是多少 m³/h？",
+        answer: "180",
+        answerLabel: "180 m³/h",
+        aliases: ["180", "180m3/h", "180 m³/h"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³/h",
+        placeholder: "输入装载能力",
+        explanation: "ZWY-180/90L 的装载能力为 180 m³/h。"
+      },
+      {
+        id: "product-51",
+        category: "product",
+        module: "产品参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "WJL-3 电动铲运机的快充时间约为多少小时？",
+        answer: "1",
+        answerLabel: "约 1 小时",
+        aliases: ["1", "1h", "1小时", "约1小时"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "小时",
+        placeholder: "输入快充时间",
+        explanation: "WJL-3 图册描述双枪快充约 1 小时，续航约 6-7 小时。"
+      },
+      {
+        id: "trade-52",
+        category: "trade",
+        module: "换汇计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "基准汇率 7.20，汇率缓冲率 3%。带缓冲的报价汇率是多少？",
+        answer: "7.416",
+        answerLabel: "7.416",
+        aliases: ["7.416"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "CNY/USD",
+        placeholder: "输入报价汇率",
+        explanation: "报价汇率 = 7.20 × (1 + 3%) = 7.416。"
+      },
+      {
+        id: "trade-53",
+        category: "trade",
+        module: "换汇计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "人民币金额 741,600 元，报价汇率 7.416。折合多少美元？",
+        answer: "100000",
+        answerLabel: "100,000 美元",
+        aliases: ["100000"],
+        numeric: true,
+        tolerance: 0.5,
+        unit: "美元",
+        placeholder: "输入美元金额",
+        explanation: "外币金额 = 741,600 ÷ 7.416 = 100,000 美元。"
+      },
+      {
+        id: "trade-54",
+        category: "trade",
+        module: "物流计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "拼箱货物总体积 12.4 CBM，总毛重 9,800 kg，费率 85 美元/计费吨。按 W/M 计算的运费是多少美元？",
+        answer: "1054",
+        answerLabel: "1,054 美元",
+        aliases: ["1054"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "美元",
+        placeholder: "输入拼箱运费",
+        explanation: "重量吨 = 9.8；计费吨 = max(12.4, 9.8) = 12.4；运费 = 12.4 × 85 = 1,054 美元。"
+      },
+      {
+        id: "trade-55",
+        category: "trade",
+        module: "物流计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "共有 47 箱，按体积单柜可装 18 箱，按重量单柜可装 22 箱。最少需要几个整柜？",
+        answer: "3",
+        answerLabel: "3 个柜",
+        aliases: ["3"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "个",
+        placeholder: "输入柜数",
+        explanation: "单柜可装 min(18, 22) = 18 箱；所需柜数 = ceil(47 ÷ 18) = 3。"
+      },
+      {
+        id: "trade-56",
+        category: "trade",
+        module: "税费计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "进口完税价格按 CIF 200,000 美元计算，关税率为 8%。关税是多少美元？",
+        answer: "16000",
+        answerLabel: "16,000 美元",
+        aliases: ["16000"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "美元",
+        placeholder: "输入关税",
+        explanation: "关税 = 完税价格 × 关税率 = 200,000 × 8% = 16,000 美元。"
+      },
+      {
+        id: "product-52",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "Z20B 的整机重量为 43,000 kg，合多少 t？",
+        answer: "43",
+        answerLabel: "43 t",
+        aliases: ["43"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入重量",
+        explanation: "43,000 kg ÷ 1,000 = 43 t。"
+      },
+      {
+        id: "product-53",
+        category: "product",
+        module: "产品参数",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL22 的杆库容量为 27+1 根，总容量是多少根？",
+        answer: "28",
+        answerLabel: "28 根",
+        aliases: ["28"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "根",
+        placeholder: "输入总容量",
+        explanation: "27+1 表示 27 根加 1 根备用或附加位置，总容量为 28 根。"
+      },
+      {
+        id: "product-54",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "ATM-1000L 的额定液压压力为 35 MPa，合多少 bar？",
+        answer: "350",
+        answerLabel: "350 bar",
+        aliases: ["350"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "bar",
+        placeholder: "输入压力",
+        explanation: "1 MPa = 10 bar，所以 35 MPa = 350 bar。"
+      },
+      {
+        id: "product-55",
+        category: "product",
+        module: "产能计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "HP3-4015 理论排量 40 m³/h，连续工作 2.5 小时的理论喷射量为多少 m³？",
+        answer: "100",
+        answerLabel: "100 m³",
+        aliases: ["100"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "m³",
+        placeholder: "输入理论喷射量",
+        explanation: "理论喷射量 = 40 × 2.5 = 100 m³，实际产量还需考虑回弹、停顿和工况。"
+      },
+      {
+        id: "product-56",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DW3-180E 整机重量约 53 t，DW3-180 约 51 t。两者相差多少 t？",
+        answer: "2",
+        answerLabel: "2 t",
+        aliases: ["2"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入差值",
+        explanation: "53 - 51 = 2 t。"
+      },
+      {
+        id: "trade-57",
+        category: "trade",
+        module: "贸易流程",
+        difficulty: "advanced",
+        question: "下列哪一项最符合出口订单从签订到退税归档的主流程顺序？",
+        options: [
+          "询盘报价 → 合同/PI → 订单评审排产 → 订舱报关 → 装船交单 → 收汇 → 退税归档",
+          "订舱报关 → 合同/PI → 询盘报价 → 收汇 → 排产 → 退税归档",
+          "合同/PI → 退税归档 → 排产 → 报关 → 收汇 → 装船",
+          "询盘报价 → 收汇 → 排产 → 合同/PI → 报关 → 装船"
+        ],
+        answer: "询盘报价 → 合同/PI → 订单评审排产 → 订舱报关 → 装船交单 → 收汇 → 退税归档",
+        explanation: "出口订单通常按报价签约、评审排产、出货报关、交单收汇和退税归档推进。"
+      },
+      {
+        id: "trade-58",
+        category: "trade",
+        module: "产地证",
+        difficulty: "advanced",
+        question: "在中国，一般原产地证通常可由哪些授权机构签发？",
+        options: [
+          "贸促会或海关等授权机构",
+          "船公司",
+          "买方银行",
+          "目的港仓库"
+        ],
+        answer: "贸促会或海关等授权机构",
+        explanation: "中国一般原产地证通常由贸促会或海关等具备签发资质的机构办理。"
+      },
+      {
+        id: "trade-59",
+        category: "trade",
+        module: "产地证",
+        difficulty: "advanced",
+        question: "Form E 主要用于什么目的？",
+        options: [
+          "中国-东盟自贸协定项下的优惠原产地证明",
+          "替代海运提单提货",
+          "证明货物已经购买保险",
+          "替代出口报关单"
+        ],
+        answer: "中国-东盟自贸协定项下的优惠原产地证明",
+        explanation: "Form E 是区域性优惠原产地证，符合条件时可帮助进口方申请关税优惠。"
+      },
+      {
+        id: "trade-60",
+        category: "trade",
+        module: "支付方式",
+        difficulty: "advanced",
+        question: "收到信用证后，审证最关键的判断是什么？",
+        options: [
+          "信用证条款是否可执行，要求提交的单据是否能够全部取得",
+          "客户是否已经订好酒店",
+          "出口包装颜色是否符合信用证",
+          "电汇手续费由谁承担"
+        ],
+        answer: "信用证条款是否可执行，要求提交的单据是否能够全部取得",
+        explanation: "审证要确认金额、期限、运输、单据和软条款均可执行，否则应改证后再发货。"
+      },
+      {
+        id: "trade-61",
+        category: "trade",
+        module: "单证物流",
+        difficulty: "advanced",
+        question: "目的国清关资料包通常不包括下列哪一项？",
+        options: [
+          "目的国进口申报资料",
+          "商业发票和装箱单",
+          "提单或运单",
+          "中国出口报关委托书"
+        ],
+        answer: "中国出口报关委托书",
+        explanation: "出口报关委托书是中国出口报关环节的资料，通常不属于目的国进口清关主资料。"
+      },
+      {
+        id: "trade-62",
+        category: "trade",
+        module: "支付方式",
+        difficulty: "advanced",
+        question: "信用证项下向银行交单时，单据种类和份数应以什么为准？",
+        options: [
+          "信用证明确要求",
+          "企业自行决定",
+          "买方口头通知",
+          "船公司建议"
+        ],
+        answer: "信用证明确要求",
+        explanation: "信用证是纯单据业务，交单种类、份数、措辞和期限都必须严格符合信用证。"
+      },
+      {
+        id: "trade-63",
+        category: "trade",
+        module: "支付方式",
+        type: "fill",
+        difficulty: "advanced",
+        question: "信用证业务中，银行审核单据但不审核什么？",
+        answer: "货物",
+        answerLabel: "货物或实际货物",
+        aliases: ["货物", "实际货物", "商品"],
+        placeholder: "输入审核以外对象",
+        explanation: "银行只处理单据，不审核货物是否真实、质量是否合格或是否按期交付。"
+      },
+      {
+        id: "trade-64",
+        category: "trade",
+        module: "单证物流",
+        type: "fill",
+        difficulty: "advanced",
+        question: "出口报关资料中，向中国海关正式申报出口的核心单据是什么？",
+        answer: "报关单",
+        answerLabel: "出口报关单",
+        aliases: ["报关单", "出口报关单"],
+        placeholder: "输入核心申报单据",
+        explanation: "出口报关单是向中国海关申报出口的核心单据，也是退税数据的重要来源。"
+      },
+      {
+        id: "trade-65",
+        category: "trade",
+        module: "产地证",
+        type: "fill",
+        difficulty: "advanced",
+        question: "进口清关中用于证明货物原产地并可能申请关税优惠的文件是什么？",
+        answer: "产地证",
+        answerLabel: "原产地证",
+        aliases: ["产地证", "原产地证", "CO", "Certificate of Origin"],
+        placeholder: "输入文件名称",
+        explanation: "原产地证用于证明货物原产地，符合条件的区域优惠产地证可用于申请关税优惠。"
+      },
+      {
+        id: "trade-66",
+        category: "trade",
+        module: "单证物流",
+        type: "fill",
+        difficulty: "advanced",
+        question: "余款未到账前，卖方通常必须控制哪种提单？",
+        answer: "正本提单",
+        answerLabel: "正本提单",
+        aliases: ["正本提单", "original B/L", "提单正本"],
+        placeholder: "输入提单类型",
+        explanation: "正本提单在未满足收款条件前不应随意寄出，避免客户取得提货权后拖欠余款。"
+      },
+      {
+        id: "trade-67",
+        category: "trade",
+        module: "单证物流",
+        type: "fill",
+        difficulty: "advanced",
+        question: "海运出口中，提单通常由谁签发？",
+        answer: "船公司或货代",
+        answerLabel: "船公司或货代",
+        aliases: ["船公司", "货代", "船公司或货代", "承运人"],
+        placeholder: "输入签发方",
+        explanation: "提单通常由船公司签发，或由具备资质的货代以承运人身份签发。"
+      },
+      {
+        id: "trade-68",
+        category: "trade",
+        module: "包装计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "单箱尺寸 120 × 80 × 60 cm，单箱体积是多少 CBM？",
+        answer: "0.576",
+        answerLabel: "0.576 CBM",
+        aliases: ["0.576"],
+        numeric: true,
+        tolerance: 0.0001,
+        unit: "CBM",
+        placeholder: "输入单箱体积",
+        explanation: "CBM = 120 × 80 × 60 ÷ 1,000,000 = 0.576 CBM。"
+      },
+      {
+        id: "trade-69",
+        category: "trade",
+        module: "包装计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "单箱体积 0.576 CBM，共 25 箱，总体积是多少 CBM？",
+        answer: "14.4",
+        answerLabel: "14.4 CBM",
+        aliases: ["14.4"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "CBM",
+        placeholder: "输入总体积",
+        explanation: "总体积 = 0.576 × 25 = 14.4 CBM。"
+      },
+      {
+        id: "trade-70",
+        category: "trade",
+        module: "包装计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "共 25 箱，每箱净重 18 kg、包装重 2 kg。总毛重是多少 kg？",
+        answer: "500",
+        answerLabel: "500 kg",
+        aliases: ["500"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kg",
+        placeholder: "输入总毛重",
+        explanation: "单箱毛重 = 18 + 2 = 20 kg；总毛重 = 20 × 25 = 500 kg。"
+      },
+      {
+        id: "trade-71",
+        category: "trade",
+        module: "报价计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "成本为 1,200 美元，目标毛利率为 30%。目标销售价是多少美元？",
+        answer: "1714.29",
+        answerLabel: "1,714.29 美元",
+        aliases: ["1714.29"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "美元",
+        placeholder: "输入目标售价",
+        explanation: "销售价 = 1,200 ÷ (1 - 30%) ≈ 1,714.29 美元。"
+      },
+      {
+        id: "product-57",
+        category: "product",
+        module: "断面选型",
+        difficulty: "advanced",
+        question: "DD20 掘进钻车的典型适用断面范围是哪一项？",
+        options: [
+          "2 × 2 至 3.5 × 3.5 m",
+          "3 × 3 至 6 × 6 m",
+          "3.5 × 3.5 至 7 × 6.7 m",
+          "4.5 × 4.5 至 8.6 × 6.8 m"
+        ],
+        answer: "3 × 3 至 6 × 6 m",
+        explanation: "DD20 适用于 3 × 3 至 6 × 6 m 断面，配窄机身和可伸缩长钻臂。"
+      },
+      {
+        id: "product-58",
+        category: "product",
+        module: "断面选型",
+        difficulty: "advanced",
+        question: "DD2-N 掘进钻车的适用断面范围是哪一项？",
+        options: [
+          "1.9 × 1.9 至 3 × 3 m",
+          "2.3 × 2.3 至 5.5 × 4.5 m",
+          "4 × 4 至 5.9 × 5.9 m",
+          "2.8 × 2.8 至 4.3 × 4.3 m"
+        ],
+        answer: "2.3 × 2.3 至 5.5 × 4.5 m",
+        explanation: "DD2-N 定位紧凑型双动力掘进钻车，适用约 2.3 × 2.3 至 5.5 × 4.5 m。"
+      },
+      {
+        id: "product-59",
+        category: "product",
+        module: "断面选型",
+        difficulty: "advanced",
+        question: "DL31 采矿钻车的典型适用断面是哪一项？",
+        options: [
+          "2.8 × 2.8 至 3.5 × 3.5 m",
+          "3.2 × 3.2 至 4 × 4 m",
+          "4 × 4 至 5.9 × 5.9 m",
+          "4 × 4 至 5.6 × 5.6 m"
+        ],
+        answer: "4 × 4 至 5.9 × 5.9 m",
+        explanation: "DL31 适用断面约 4 × 4 至 5.9 × 5.9 m，最大孔深约 45 m。"
+      },
+      {
+        id: "product-60",
+        category: "product",
+        module: "断面选型",
+        difficulty: "advanced",
+        question: "DS31 锚杆钻车的典型适用断面是哪一项？",
+        options: [
+          "2.8 × 2.8 至 5.1 × 5.6 m",
+          "3.5 × 3.5 至 6 × 6 m",
+          "4.5 × 4.5 至 7 × 7 m",
+          "3 × 3 至 6 × 6 m"
+        ],
+        answer: "3.5 × 3.5 至 6 × 6 m",
+        explanation: "DS31 适用 3.5 × 3.5 至 6 × 6 m，并具备杆库和挂网机械手等配置。"
+      },
+      {
+        id: "product-61",
+        category: "product",
+        module: "结构部件",
+        difficulty: "advanced",
+        question: "地下铲运机 LHD 的典型结构组合是什么？",
+        options: [
+          "铰接式底盘、铲斗、举升翻斗机构、四轮驱动",
+          "裁割臂、铲板、刮板输送机",
+          "泵送系统、速凝剂系统、喷头",
+          "钻臂、推进梁、凿岩机、杆库"
+        ],
+        answer: "铰接式底盘、铲斗、举升翻斗机构、四轮驱动",
+        explanation: "LHD 通过前铲斗铲取，铰接底盘短距离运输，再举升翻斗卸料。"
+      },
+      {
+        id: "product-62",
+        category: "product",
+        module: "结构部件",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DS21 适合的锚杆长度范围是多少 m？",
+        answer: "1.5-2.5",
+        answerLabel: "1.5-2.5 m",
+        aliases: ["1.5-2.5", "1.5~2.5", "1.5—2.5"],
+        placeholder: "输入锚杆长度范围",
+        explanation: "DS21 主要面向中小断面，锚杆长度范围通常为 1.5-2.5 m。"
+      },
+      {
+        id: "product-63",
+        category: "product",
+        module: "湿喷参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "HP3-4015 湿喷台车的最大喷射宽度是多少 m？",
+        answer: "26",
+        answerLabel: "26 m",
+        aliases: ["26", "26m", "26 m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入喷射宽度",
+        explanation: "HP3-4015 的喷射高度为 15.8 m，喷射宽度为 26 m。"
+      },
+      {
+        id: "product-64",
+        category: "product",
+        module: "湿喷参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "HP3-4015 湿喷台车的最大喷射高度是多少 m？",
+        answer: "15.8",
+        answerLabel: "15.8 m",
+        aliases: ["15.8", "15.8m", "15.8 m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入喷射高度",
+        explanation: "HP3-4015 的喷射高度为 15.8 m。"
+      },
+      {
+        id: "product-65",
+        category: "product",
+        module: "运矿车参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "UK-20 地下运矿车的额定载重是多少 t？",
+        answer: "20",
+        answerLabel: "20 t",
+        aliases: ["20", "20t", "20 t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入额定载重",
+        explanation: "UK-20 的标准斗容约 10 m³，额定载重 20 t。"
+      },
+      {
+        id: "product-66",
+        category: "product",
+        module: "运矿车参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "UK-30 地下运矿车的额定载重是多少 t？",
+        answer: "30",
+        answerLabel: "30 t",
+        aliases: ["30", "30t", "30 t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入额定载重",
+        explanation: "UK-30 的标准斗容约 15 m³，额定载重 30 t。"
+      },
+      {
+        id: "product-67",
+        category: "product",
+        module: "电动铲运机",
+        type: "fill",
+        difficulty: "advanced",
+        question: "WJL-3 电动铲运机的标准斗容是多少 m³？",
+        answer: "3",
+        answerLabel: "3 m³",
+        aliases: ["3", "3m3", "3 m³"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³",
+        placeholder: "输入斗容",
+        explanation: "WJL-3 的标准斗容为 3 m³，额定载重 7 t。"
+      },
+      {
+        id: "product-68",
+        category: "product",
+        module: "装载参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "ZWY-120/55L 履带式挖掘装载机的装载能力是多少 m³/h？",
+        answer: "120",
+        answerLabel: "120 m³/h",
+        aliases: ["120", "120m3/h", "120 m³/h"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³/h",
+        placeholder: "输入装载能力",
+        explanation: "ZWY-120/55L 的装载能力为 120 m³/h。"
+      },
+      {
+        id: "product-69",
+        category: "product",
+        module: "参数计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL52-i 最大孔深超过 54 m，DL31 最大孔深约 45 m，两者相差多少 m？",
+        answer: "9",
+        answerLabel: "9 m",
+        aliases: ["9"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入差值",
+        explanation: "54 - 45 = 9 m。实际选型仍需按孔径、岩性和施工方式确认。"
+      },
+      {
+        id: "product-70",
+        category: "product",
+        module: "参数换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "Z20 系列可选钻杆长度 4915 mm，合多少米？",
+        answer: "4.915",
+        answerLabel: "4.915 m",
+        aliases: ["4.915"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入长度",
+        explanation: "4915 mm ÷ 1000 = 4.915 m。"
+      },
+      {
+        id: "product-71",
+        category: "product",
+        module: "产能计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "HP3-4015 理论排量 40 m³/h，连续工作 1.75 小时的理论喷射量为多少 m³？",
+        answer: "70",
+        answerLabel: "70 m³",
+        aliases: ["70"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "m³",
+        placeholder: "输入理论喷射量",
+        explanation: "理论喷射量 = 40 × 1.75 = 70 m³，实际值需考虑回弹、停顿和工况。"
+      },
+      {
+        id: "dev-01",
+        category: "product",
+        specialty: "development",
+        module: "DD断面",
+        difficulty: "advanced",
+        question: "DD10 液压掘进钻车的典型适用断面范围是哪一项？",
+        options: [
+          "1.9 × 1.9 至 3 × 3 m",
+          "2 × 2 至 3.5 × 3.5 m",
+          "2.8 × 2.8 至 6 × 6 m",
+          "3.5 × 3.5 至 7 × 6.7 m"
+        ],
+        answer: "1.9 × 1.9 至 3 × 3 m",
+        explanation: "DD10 是紧凑型掘进钻车，典型断面为 1.9 × 1.9 至 3 × 3 m。"
+      },
+      {
+        id: "dev-02",
+        category: "product",
+        specialty: "development",
+        module: "DD断面",
+        difficulty: "advanced",
+        question: "DD20-N 液压掘进钻车的典型适用断面范围是哪一项？",
+        options: [
+          "1.9 × 1.9 至 3 × 3 m",
+          "2 × 2 至 3.5 × 3.5 m",
+          "3 × 3 至 6 × 6 m",
+          "4.5 × 4.5 至 8.6 × 6.8 m"
+        ],
+        answer: "2 × 2 至 3.5 × 3.5 m",
+        explanation: "DD20-N 面向狭小巷道，适用断面为 2 × 2 至 3.5 × 3.5 m。"
+      },
+      {
+        id: "dev-03",
+        category: "product",
+        specialty: "development",
+        module: "DD断面",
+        difficulty: "advanced",
+        question: "DD21 液压掘进钻车的典型适用断面范围是哪一项？",
+        options: [
+          "2 × 2 至 3.5 × 3.5 m",
+          "2.8 × 2.8 至 6 × 6 m",
+          "3.5 × 3.5 至 7 × 6.7 m",
+          "4.5 × 4.5 至 8.6 × 6.8 m"
+        ],
+        answer: "2.8 × 2.8 至 6 × 6 m",
+        explanation: "DD21 采用窄机身和可伸缩长钻臂，适用约 2.8 × 2.8 至 6 × 6 m。"
+      },
+      {
+        id: "dev-04",
+        category: "product",
+        specialty: "development",
+        module: "DD断面",
+        difficulty: "advanced",
+        question: "DD31 液压掘进钻车的典型适用断面范围是哪一项？",
+        options: [
+          "2.8 × 2.8 至 6 × 6 m",
+          "3.5 × 3.5 至 7 × 6.7 m",
+          "4 × 4 至 5.9 × 5.9 m",
+          "4.5 × 4.5 至 8.6 × 6.8 m"
+        ],
+        answer: "3.5 × 3.5 至 7 × 6.7 m",
+        explanation: "DD31 适用约 3.5 × 3.5 至 7 × 6.7 m，整机性能高于小型 DD 系列。"
+      },
+      {
+        id: "dev-05",
+        category: "product",
+        specialty: "development",
+        module: "DD结构",
+        difficulty: "advanced",
+        question: "DD42 液压掘进钻车最突出的结构特点是什么？",
+        options: [
+          "双臂和两套独立液压凿岩系统",
+          "单臂加吊篮",
+          "仅用于锚索注浆",
+          "采用铲斗装载和刮板输送"
+        ],
+        answer: "双臂和两套独立液压凿岩系统",
+        explanation: "DD42 面向大断面高效掘进，采用双臂和两套独立液压凿岩系统。"
+      },
+      {
+        id: "dev-06",
+        category: "product",
+        specialty: "development",
+        module: "DD选型",
+        difficulty: "advanced",
+        question: "项目断面约 2.5 × 2.5 至 4 × 4 m，重视低矮机身、短距离转场和斜坡道通过性。优先考虑哪个型号？",
+        options: ["DD10", "DT1-14", "DD31", "DD42"],
+        answer: "DT1-14",
+        explanation: "DT1-14 机身小，适合 2.5 × 2.5 至 4 × 4 m 断面以及斜坡道和短距离转场。"
+      },
+      {
+        id: "dev-07",
+        category: "product",
+        specialty: "development",
+        module: "DD电脑型",
+        difficulty: "advanced",
+        question: "DD21-i 电脑掘进钻车相对普通 DD21，主要增加了什么能力？",
+        options: [
+          "电脑定位、布孔显示、自动凿岩和参数记录",
+          "铲斗装载和尾部卸载",
+          "混凝土泵送和速凝剂喷射",
+          "锚索张拉和注浆"
+        ],
+        answer: "电脑定位、布孔显示、自动凿岩和参数记录",
+        explanation: "DD21-i 提供电脑控制、图形化孔位、自动定位与凿岩、数据记录和上传能力。"
+      },
+      {
+        id: "dev-08",
+        category: "product",
+        specialty: "development",
+        module: "DD电脑型",
+        difficulty: "advanced",
+        question: "DD41-i 电脑掘进钻车的主电机配置是哪一项？",
+        options: ["2 × 55 kW", "1 × 55 kW", "1 × 92 kW", "3 × 75 kW"],
+        answer: "2 × 55 kW",
+        explanation: "DD41-i 主电机为 2 × 55 kW，柴油机功率为 92 kW，整机重量约 22.3 t。"
+      },
+      {
+        id: "dev-09",
+        category: "product",
+        specialty: "development",
+        module: "凿岩机",
+        difficulty: "advanced",
+        question: "在其他条件相近的硬岩掘进工况下，A22D 相对 A18D/L 的主要优势是什么？",
+        options: [
+          "冲击功率更高，硬岩效率更强",
+          "只能施工更小孔径",
+          "没有回转系统",
+          "只能用于锚索钻孔"
+        ],
+        answer: "冲击功率更高，硬岩效率更强",
+        explanation: "A22D 最大冲击功率 22 kW，高于 A18D/L 的 18 kW，更适合较高硬度岩石。"
+      },
+      {
+        id: "dev-10",
+        category: "product",
+        specialty: "development",
+        module: "DD结构",
+        difficulty: "advanced",
+        question: "在掘进钻车中，钻臂的主要作用是什么？",
+        options: [
+          "把推进梁和凿岩机定位到工作面并调整角度和姿态",
+          "储存液压油并散热",
+          "驱动铲斗完成装载",
+          "输送速凝剂到喷头"
+        ],
+        answer: "把推进梁和凿岩机定位到工作面并调整角度和姿态",
+        explanation: "钻臂负责覆盖范围和孔位定位，推进梁再引导凿岩机沿钻孔方向推进。"
+      },
+      {
+        id: "dev-11",
+        category: "product",
+        specialty: "development",
+        module: "DD参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD20 液压掘进钻车的整机重量约为多少 t？",
+        answer: "13",
+        answerLabel: "13 t",
+        aliases: ["13", "13t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入整机重量",
+        explanation: "DD20 整机重量约 13 t，行走速度约 10 km/h。"
+      },
+      {
+        id: "dev-12",
+        category: "product",
+        specialty: "development",
+        module: "DD参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD31 液压掘进钻车的整机重量约为多少 t？",
+        answer: "15.4",
+        answerLabel: "15.4 t",
+        aliases: ["15.4", "15.4t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入整机重量",
+        explanation: "DD31 整机重量约 15.4 t，行走速度约 13.5 km/h。"
+      },
+      {
+        id: "dev-13",
+        category: "product",
+        specialty: "development",
+        module: "DD参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD42 液压掘进钻车的整机重量约为多少 t？",
+        answer: "23",
+        answerLabel: "23 t",
+        aliases: ["23", "23t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入整机重量",
+        explanation: "DD42 面向大断面双臂掘进，整机重量约 23 t。"
+      },
+      {
+        id: "dev-14",
+        category: "product",
+        specialty: "development",
+        module: "DD断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD2-N 液压掘进钻车的适用断面范围是多少？",
+        answer: "2.3×2.3-5.5×4.5",
+        answerLabel: "2.3 × 2.3 至 5.5 × 4.5 m",
+        aliases: ["2.3x2.3-5.5x4.5", "2.3×2.3-5.5×4.5", "2.3*2.3-5.5*4.5"],
+        placeholder: "输入断面范围",
+        explanation: "DD2-N 为紧凑、双动力系统掘进钻车，适用约 2.3 × 2.3 至 5.5 × 4.5 m。"
+      },
+      {
+        id: "dev-15",
+        category: "product",
+        specialty: "development",
+        module: "DD尺寸",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 的机宽约为多少 m？",
+        answer: "1.3",
+        answerLabel: "1.3 m",
+        aliases: ["1.3", "1.3m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入机宽",
+        explanation: "DD10 机宽约 1.3 m，最低高度约 1.65 m。"
+      },
+      {
+        id: "dev-16",
+        category: "product",
+        specialty: "development",
+        module: "DD尺寸",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD20-N 的运输高度约为多少 m？",
+        answer: "1.84",
+        answerLabel: "1.84 m",
+        aliases: ["1.84", "1.84m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入运输高度",
+        explanation: "DD20-N 运输高度约 1.84 m，机宽约 1.25 m，适合狭小巷道。"
+      },
+      {
+        id: "dev-17",
+        category: "product",
+        specialty: "development",
+        module: "凿岩机",
+        type: "fill",
+        difficulty: "advanced",
+        question: "S20D/L 凿岩机的最大冲击功率是多少 kW？",
+        answer: "20",
+        answerLabel: "20 kW",
+        aliases: ["20", "20kW"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入冲击功率",
+        explanation: "S20D/L 为 20 kW 凿岩机，常见孔径 43-65 mm。"
+      },
+      {
+        id: "dev-18",
+        category: "product",
+        specialty: "development",
+        module: "凿岩机",
+        type: "fill",
+        difficulty: "advanced",
+        question: "A22D 凿岩机的冲击频率是多少 Hz？",
+        answer: "73",
+        answerLabel: "73 Hz",
+        aliases: ["73", "73Hz"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "Hz",
+        placeholder: "输入冲击频率",
+        explanation: "A22D 最大冲击功率 22 kW，冲击频率 73 Hz，最大压力 250 bar。"
+      },
+      {
+        id: "dev-19",
+        category: "product",
+        specialty: "development",
+        module: "DD电脑型",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD21-i 电脑掘进钻车的适应断面约为多少 m × 多少 m？",
+        answer: "5×5",
+        answerLabel: "5 × 5 m",
+        aliases: ["5x5", "5×5", "5*5"],
+        placeholder: "输入断面尺寸",
+        explanation: "DD21-i 的适应断面约为 5 × 5 m，整机重量约 11.5 t。"
+      },
+      {
+        id: "dev-20",
+        category: "product",
+        specialty: "development",
+        module: "DD电脑型",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD31-i 电脑掘进钻车的整机重量约为多少 t？",
+        answer: "13",
+        answerLabel: "13 t",
+        aliases: ["13", "13t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入整机重量",
+        explanation: "DD31-i 整机重量约 13 t，适应断面约 7.17 × 6.64 m。"
+      },
+      {
+        id: "dev-21",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 最小断面 1.9 × 1.9 m，其面积是多少 m²？",
+        answer: "3.61",
+        answerLabel: "3.61 m²",
+        aliases: ["3.61"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "1.9 × 1.9 = 3.61 m²。"
+      },
+      {
+        id: "dev-22",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 最大断面 3 × 3 m，其面积是多少 m²？",
+        answer: "9",
+        answerLabel: "9 m²",
+        aliases: ["9"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "3 × 3 = 9 m²。"
+      },
+      {
+        id: "dev-23",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD20-N 最大断面 3.5 × 3.5 m，其面积是多少 m²？",
+        answer: "12.25",
+        answerLabel: "12.25 m²",
+        aliases: ["12.25"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "3.5 × 3.5 = 12.25 m²。"
+      },
+      {
+        id: "dev-24",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD42 最大断面 8.6 × 6.8 m，其面积是多少 m²？",
+        answer: "58.48",
+        answerLabel: "58.48 m²",
+        aliases: ["58.48"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "8.6 × 6.8 = 58.48 m²。"
+      },
+      {
+        id: "dev-25",
+        category: "product",
+        specialty: "development",
+        module: "DD换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "A22D 最大冲击压力 250 bar，合多少 MPa？",
+        answer: "25",
+        answerLabel: "25 MPa",
+        aliases: ["25"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "MPa",
+        placeholder: "输入压力",
+        explanation: "1 bar = 0.1 MPa，250 bar = 25 MPa。"
+      },
+      {
+        id: "dev-26",
+        category: "product",
+        specialty: "development",
+        module: "DD换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "S20D/L 最大冲击压力 220 bar，合多少 MPa？",
+        answer: "22",
+        answerLabel: "22 MPa",
+        aliases: ["22"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "MPa",
+        placeholder: "输入压力",
+        explanation: "220 × 0.1 = 22 MPa。"
+      },
+      {
+        id: "dev-27",
+        category: "product",
+        specialty: "development",
+        module: "DD换算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "A18D/L 最大回转扭矩 1000 N·m，合多少 kN·m？",
+        answer: "1",
+        answerLabel: "1 kN·m",
+        aliases: ["1", "1kNm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kN·m",
+        placeholder: "输入扭矩",
+        explanation: "1 kN = 1000 N，因此 1000 N·m = 1 kN·m。"
+      },
+      {
+        id: "dev-28",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD41-i 配置 2 台 55 kW 主电机，主电机总功率是多少 kW？",
+        answer: "110",
+        answerLabel: "110 kW",
+        aliases: ["110"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入总功率",
+        explanation: "2 × 55 = 110 kW。"
+      },
+      {
+        id: "dev-29",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "3 台 DD31，单台整机重量约 15.4 t，总重多少 t？",
+        answer: "46.2",
+        answerLabel: "46.2 t",
+        aliases: ["46.2"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入总重",
+        explanation: "15.4 × 3 = 46.2 t。"
+      },
+      {
+        id: "dev-30",
+        category: "product",
+        specialty: "development",
+        module: "DD计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "4 台 DD20，单台整机重量约 13 t，总重多少 t？",
+        answer: "52",
+        answerLabel: "52 t",
+        aliases: ["52"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入总重",
+        explanation: "13 × 4 = 52 t。"
+      },
+      {
+        id: "exam-01",
+        category: "product",
+        module: "凿岩机基础",
+        type: "fill",
+        difficulty: "advanced",
+        question: "世界上三大主要凿岩机品牌是哪三个？",
+        answer: "安百拓、山特维克、蒙特贝",
+        answerLabel: "安百拓、山特维克、蒙特贝",
+        aliases: [
+          "安百拓、山特维克、蒙特贝",
+          "安百拓 山特维克 蒙特贝",
+          "Epiroc、Sandvik、Montabert",
+          "Epiroc Sandvik Montabert"
+        ],
+        placeholder: "输入三个品牌",
+        explanation: "三大主要凿岩机品牌为安百拓 Epiroc、山特维克 Sandvik、蒙特贝 Montabert。"
+      },
+      {
+        id: "exam-02",
+        category: "product",
+        module: "凿岩机基础",
+        type: "fill",
+        difficulty: "advanced",
+        question: "凿岩机冲击性能的主要参数包括哪四项？",
+        answer: "冲击功率、冲击压力、冲击能、冲击频率",
+        answerLabel: "冲击功率、冲击压力、冲击能、冲击频率",
+        aliases: [
+          "冲击功率、冲击压力、冲击能、冲击频率",
+          "冲击功率 冲击压力 冲击能 冲击频率"
+        ],
+        placeholder: "输入四个冲击参数",
+        explanation: "冲击性能主要看冲击功率、冲击压力、冲击能和冲击频率。"
+      },
+      {
+        id: "exam-03",
+        category: "product",
+        module: "矿山工艺",
+        type: "fill",
+        difficulty: "advanced",
+        question: "地下岩石开挖的主要工艺顺序是什么？",
+        answer: "凿岩、装药、爆破、通风、撬毛、出渣、锚固、喷浆",
+        answerLabel: "凿岩、装药、爆破、通风、撬毛、出渣、锚固、喷浆",
+        aliases: [
+          "凿岩、装药、爆破、通风、撬毛、出渣、锚固、喷浆",
+          "凿岩 装药 爆破 通风 撬毛 出渣 锚固 喷浆"
+        ],
+        placeholder: "输入主要工艺顺序",
+        explanation: "典型顺序为凿岩、装药、爆破、通风、撬毛、出渣、锚固、喷浆。"
+      },
+      {
+        id: "exam-04",
+        category: "product",
+        module: "矿山工艺",
+        type: "fill",
+        difficulty: "advanced",
+        question: "试卷中列出的五种常见矿山开采方法是什么？",
+        answer: "分层充填法、分段空场法、无底柱分段崩落法、房柱法、自然崩落法",
+        answerLabel: "分层充填法、分段空场法、无底柱分段崩落法、房柱法、自然崩落法",
+        aliases: [
+          "分层充填法、分段空场法、无底柱分段崩落法、房柱法、自然崩落法",
+          "分层充填法 分段空场法 无底柱分段崩落法 房柱法 自然崩落法"
+        ],
+        placeholder: "输入五种采矿方法",
+        explanation: "五种方法为分层充填法、分段空场法、无底柱分段崩落法、房柱法和自然崩落法。"
+      },
+      {
+        id: "exam-05",
+        category: "product",
+        module: "装运参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "ZWY-80/45L 扒渣机的理论最大装渣方量是多少 m³/h？",
+        answer: "80",
+        answerLabel: "80 m³/h",
+        aliases: ["80", "80m3/h", "80 m³/h"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³/h",
+        placeholder: "输入装渣方量",
+        explanation: "ZWY-80/45L 的理论最大装渣方量为 80 m³/h。"
+      },
+      {
+        id: "exam-06",
+        category: "product",
+        module: "装运参数",
+        difficulty: "advanced",
+        question: "WJ-2 铲运机的额定载重是多少？",
+        options: ["1 t", "2 t", "4 t", "7 t"],
+        answer: "4 t",
+        explanation: "WJ-2 标准斗容 2 m³，额定载重 4 t。"
+      },
+      {
+        id: "exam-07",
+        category: "trade",
+        module: "贸易术语",
+        difficulty: "advanced",
+        question: "Incoterms 2020 下，CIF 与 CFR 的货物风险转移界限是什么？",
+        options: ["装运港船舷", "装运港货物装上船", "目的港船上", "目的港码头"],
+        answer: "装运港货物装上船",
+        explanation: "CIF 和 CFR 的风险均在装运港货物装上船时转移。"
+      },
+      {
+        id: "exam-08",
+        category: "trade",
+        module: "单证物流",
+        difficulty: "advanced",
+        question: "下列哪种单据通常具有物权凭证性质？",
+        options: ["合同", "商业发票", "海运提单", "报关单"],
+        answer: "海运提单",
+        explanation: "海运提单在特定条件下可作为物权凭证；发票、合同和报关单通常不具备该性质。"
+      },
+      {
+        id: "exam-09",
+        category: "product",
+        module: "产品参数",
+        difficulty: "advanced",
+        question: "Z20 全工法直臂凿岩台车的整机重量约为多少？",
+        options: ["20 t", "25 t", "30 t", "37 t"],
+        answer: "37 t",
+        explanation: "Z20 标准型整机重量约 37,000 kg，即 37 t。"
+      },
+      {
+        id: "exam-10",
+        category: "product",
+        module: "装运参数",
+        difficulty: "advanced",
+        question: "ZWY-80/45L 履带式挖掘装载机的理论装渣能力是多少？",
+        options: ["30 m³/h", "45 m³/h", "60 m³/h", "80 m³/h"],
+        answer: "80 m³/h",
+        explanation: "ZWY-80/45L 的装载能力为 80 m³/h。"
+      },
+      {
+        id: "exam-11",
+        category: "trade",
+        module: "贸易术语",
+        type: "judge",
+        difficulty: "advanced",
+        question: "FOB 下卖方负责把货物装上船，但装船费用由买方承担。",
+        options: ["正确", "错误"],
+        answer: "错误",
+        explanation: "FOB 卖方负责出口清关和装船，通常承担装船相关费用；买方负责主运费和保险。"
+      },
+      {
+        id: "exam-12",
+        category: "trade",
+        module: "产地证",
+        type: "judge",
+        difficulty: "advanced",
+        question: "一般原产地证主要用于证明货物原产地，通常不能直接享受区域优惠税率。",
+        options: ["正确", "错误"],
+        answer: "正确",
+        explanation: "一般 CO 主要证明原产地；区域优惠税率通常需要对应的优惠原产地证。"
+      },
+      {
+        id: "exam-13",
+        category: "trade",
+        module: "产地证",
+        type: "judge",
+        difficulty: "advanced",
+        question: "产地证只能由海关签发。",
+        options: ["正确", "错误"],
+        answer: "错误",
+        explanation: "中国产地证可由贸促会或海关等具备资质的机构办理，不同证书类型适用机构不同。"
+      },
+      {
+        id: "exam-14",
+        category: "trade",
+        module: "支付方式",
+        type: "judge",
+        difficulty: "advanced",
+        question: "UCP 600 下，银行审单主要核对单据表面是否相符，不负责审核货物实际情况。",
+        options: ["正确", "错误"],
+        answer: "正确",
+        explanation: "信用证是纯单据业务，银行审查单据表面相符，不审核货物真实性和质量。"
+      },
+      {
+        id: "exam-15",
+        category: "trade",
+        module: "贸易术语",
+        type: "judge",
+        difficulty: "advanced",
+        question: "FCA 适用于各种运输方式，交货地点可以是卖方所在地或其他指定地点。",
+        options: ["正确", "错误"],
+        answer: "正确",
+        explanation: "FCA 可用于任何运输方式，卖方在指定地点把货交给买方指定的承运人。"
+      },
+      {
+        id: "exam-16",
+        category: "trade",
+        module: "保险计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "CIF 发票金额 20,000 美元，投保加成 110%，保险费率 0.8%。保险费是多少美元？",
+        answer: "176",
+        answerLabel: "176 美元",
+        aliases: ["176"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "美元",
+        placeholder: "输入保险费",
+        explanation: "保险费 = 20,000 × 110% × 0.8% = 176 美元。"
+      },
+      {
+        id: "exam-17",
+        category: "trade",
+        module: "贸易术语",
+        type: "calc",
+        difficulty: "advanced",
+        question: "FOB 10,000 美元，海运费 3,000 美元，保险费率 0.6%，投保加成 110%。CIF 是多少美元？",
+        answer: "13086.37",
+        answerLabel: "13,086.37 美元",
+        aliases: ["13086.37"],
+        numeric: true,
+        tolerance: 0.1,
+        unit: "美元",
+        placeholder: "输入 CIF 金额",
+        explanation: "CIF = 13,000 ÷ (1 - 1.1 × 0.006) ≈ 13,086.37 美元。"
+      },
+      {
+        id: "exam-18",
+        category: "trade",
+        module: "物流计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "国际快递包裹长 52 cm、宽 43 cm、高 38 cm，体积重系数 5000。体积重四舍五入取整是多少 kg？",
+        answer: "17",
+        answerLabel: "17 kg",
+        aliases: ["17"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kg",
+        placeholder: "输入计费重量",
+        explanation: "52 × 43 × 38 ÷ 5000 = 16.99 kg，四舍五入为 17 kg。"
+      },
+      {
+        id: "exam-19",
+        category: "product",
+        module: "电脑台车",
+        type: "short",
+        difficulty: "advanced",
+        question: "简述单臂全电脑凿岩台车的主要功能。",
+        answerLabel: "按炮孔图精准对孔、一键凿岩、电平行、自动移臂打孔、MWD 数据记录上传、掌子面点云扫描、选配远程操控",
+        keywordGroups: [
+          ["炮孔图", "孔位", "精准对孔"],
+          ["一键凿岩", "自动凿岩"],
+          ["电平行", "臂架姿态", "自动移臂"],
+          ["MWD", "数据记录", "上传"],
+          ["点云", "扫描"],
+          ["远程"]
+        ],
+        keywordThreshold: 3,
+        placeholder: "填写电脑台车的关键功能",
+        explanation: "电脑台车的核心能力包括精准定位、一键凿岩、姿态控制、自动移臂、数据记录和点云扫描。"
+      },
+      {
+        id: "exam-20",
+        category: "trade",
+        module: "单证物流",
+        type: "short",
+        difficulty: "advanced",
+        question: "简述报关资料和目的国清关资料的主要组成及区别。",
+        answerLabel: "报关资料含合同、发票、箱单、报关草单和申报要素；目的国清关资料含发票、箱单、提单及条件性产地证等",
+        keywordGroups: [
+          ["合同"],
+          ["发票"],
+          ["箱单", "装箱单"],
+          ["报关草单", "申报要素", "报关单"],
+          ["提单", "运单"],
+          ["产地证", "原产地证"]
+        ],
+        keywordThreshold: 4,
+        placeholder: "填写两类资料的主要内容和区别",
+        explanation: "报关资料服务中国出口申报，目的国清关资料服务进口申报，二者有共同单据但用途不同。"
+      },
+      {
+        id: "mine-01",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        difficulty: "advanced",
+        question: "DL05 采矿台车的最大孔深约为多少？",
+        options: ["20 m", "30 m", "45 m", "54 m"],
+        answer: "20 m",
+        explanation: "DL05 是迷你型全液压采矿台车，最大孔深约 20 m。"
+      },
+      {
+        id: "mine-02",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        difficulty: "advanced",
+        question: "DL1 采矿台车的一次钻孔深度约为多少？",
+        options: ["20 m", "30 m", "40 m", "54 m"],
+        answer: "30 m",
+        explanation: "DL1 结构紧凑，采用电动液压和万向悬臂，一次钻孔约 30 m。"
+      },
+      {
+        id: "mine-03",
+        category: "product",
+        specialty: "mining",
+        module: "DL结构",
+        difficulty: "advanced",
+        question: "DL22 的杆库容量是多少？",
+        options: ["10+1", "18+1", "27+1", "33+1"],
+        answer: "27+1",
+        explanation: "DL22 配 27+1 根大杆库，并支持自动接卸杆。"
+      },
+      {
+        id: "mine-04",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        difficulty: "advanced",
+        question: "DL25 的最大孔深能力是哪一项？",
+        options: ["约 20 m", "30 m 以上", "约 45 m", "54 m 以上"],
+        answer: "30 m 以上",
+        explanation: "DL25 采用摇臂式结构，最大孔深能力为 30 m 以上。"
+      },
+      {
+        id: "mine-05",
+        category: "product",
+        specialty: "mining",
+        module: "DL结构",
+        difficulty: "advanced",
+        question: "DL30 的结构与动力特点是什么？",
+        options: [
+          "悬臂式、全柴动力、单储杆仓，一次孔深约 20 m",
+          "三臂电动锚杆施工",
+          "全电脑自动布孔和点云扫描",
+          "潜孔锤跟钻头进入孔底"
+        ],
+        answer: "悬臂式、全柴动力、单储杆仓，一次孔深约 20 m",
+        explanation: "DL30 为悬臂式全柴动力采矿台车，配单储杆仓，一次孔深约 20 m。"
+      },
+      {
+        id: "mine-06",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        difficulty: "advanced",
+        question: "DL31 的持平钻孔覆盖和遥控配置特点是什么？",
+        options: [
+          "3 m 持平钻孔覆盖，配便携有线遥控",
+          "只能人工手动操作，无遥控",
+          "全电脑自动布孔并配点云扫描",
+          "采用潜孔锤跟钻头进入孔底"
+        ],
+        answer: "3 m 持平钻孔覆盖，配便携有线遥控",
+        explanation: "DL31 可形成 3 m 持平钻孔覆盖，并配置便携有线遥控。"
+      },
+      {
+        id: "mine-07",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        difficulty: "advanced",
+        question: "DL52-i 的主要孔径范围是多少？",
+        options: ["33-51 mm", "64-89 mm", "76-102 mm", "90-115 mm"],
+        answer: "90-115 mm",
+        explanation: "DL52-i 面向更大孔径和更深孔施工，孔径范围 90-115 mm。"
+      },
+      {
+        id: "mine-08",
+        category: "product",
+        specialty: "mining",
+        module: "DL结构",
+        difficulty: "advanced",
+        question: "DL52-i 的突出配置是什么？",
+        options: [
+          "33 kW 凿岩机、自动换杆、模块化设计",
+          "铲斗装载和刮板输送",
+          "混凝土泵送和速凝剂系统",
+          "单轨吊挂锚杆施工"
+        ],
+        answer: "33 kW 凿岩机、自动换杆、模块化设计",
+        explanation: "DL52-i 具备 33 kW 凿岩机、自动换杆和模块化设计，适合深孔高效施工。"
+      },
+      {
+        id: "mine-09",
+        category: "product",
+        specialty: "mining",
+        module: "DL选型",
+        difficulty: "advanced",
+        question: "与 DD 掘进钻车相比，DL 采矿台车的典型施工对象是什么？",
+        options: [
+          "中深孔、扇形孔和平行孔",
+          "巷道爆破掘进孔",
+          "锚杆、锚索和挂网",
+          "钢拱架安装"
+        ],
+        answer: "中深孔、扇形孔和平行孔",
+        explanation: "DD 主要打掘进炮孔，DL 主要打中深孔、扇形孔和平行孔。"
+      },
+      {
+        id: "mine-10",
+        category: "product",
+        specialty: "mining",
+        module: "DL选型",
+        difficulty: "advanced",
+        question: "断面约 3.2 × 3.2 至 4 × 4 m，需要一次 40 余米深孔和 27+1 杆库。优先选择哪个型号？",
+        options: ["DL05", "DL22", "DL31", "DL52-i"],
+        answer: "DL22",
+        explanation: "DL22 适用 3.2 × 3.2 至 4 × 4 m，配 27+1 杆库，一次孔深 40 余米。"
+      },
+      {
+        id: "mine-11",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL05 的适用断面范围是多少？",
+        answer: "2.8×2.8-3.5×3.5",
+        answerLabel: "2.8 × 2.8 至 3.5 × 3.5 m",
+        aliases: ["2.8x2.8-3.5x3.5", "2.8×2.8-3.5×3.5", "2.8*2.8-3.5*3.5"],
+        placeholder: "输入断面范围",
+        explanation: "DL05 适用约 2.8 × 2.8 至 3.5 × 3.5 m。"
+      },
+      {
+        id: "mine-12",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL1 的适用断面范围是多少？",
+        answer: "2.8×2.8-4.3×4.3",
+        answerLabel: "2.8 × 2.8 至 4.3 × 4.3 m",
+        aliases: ["2.8x2.8-4.3x4.3", "2.8×2.8-4.3×4.3", "2.8*2.8-4.3*4.3"],
+        placeholder: "输入断面范围",
+        explanation: "DL1 适用约 2.8 × 2.8 至 4.3 × 4.3 m。"
+      },
+      {
+        id: "mine-13",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL22 的适用断面范围是多少？",
+        answer: "3.2×3.2-4×4",
+        answerLabel: "3.2 × 3.2 至 4 × 4 m",
+        aliases: ["3.2x3.2-4x4", "3.2×3.2-4×4", "3.2*3.2-4*4"],
+        placeholder: "输入断面范围",
+        explanation: "DL22 适用约 3.2 × 3.2 至 4 × 4 m。"
+      },
+      {
+        id: "mine-14",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL25 的适用断面范围是多少？",
+        answer: "2.8×2.8-4.3×4.3",
+        answerLabel: "2.8 × 2.8 至 4.3 × 4.3 m",
+        aliases: ["2.8x2.8-4.3x4.3", "2.8×2.8-4.3×4.3", "2.8*2.8-4.3*4.3"],
+        placeholder: "输入断面范围",
+        explanation: "DL25 适用约 2.8 × 2.8 至 4.3 × 4.3 m。"
+      },
+      {
+        id: "mine-15",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL30 的适用断面范围是多少？",
+        answer: "3.5×3.5-5×5",
+        answerLabel: "3.5 × 3.5 至 5 × 5 m",
+        aliases: ["3.5x3.5-5x5", "3.5×3.5-5×5", "3.5*3.5-5*5"],
+        placeholder: "输入断面范围",
+        explanation: "DL30 适用约 3.5 × 3.5 至 5 × 5 m。"
+      },
+      {
+        id: "mine-16",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL31 的适用断面范围是多少？",
+        answer: "4×4-5.9×5.9",
+        answerLabel: "4 × 4 至 5.9 × 5.9 m",
+        aliases: ["4x4-5.9x5.9", "4×4-5.9×5.9", "4*4-5.9*5.9"],
+        placeholder: "输入断面范围",
+        explanation: "DL31 适用约 4 × 4 至 5.9 × 5.9 m。"
+      },
+      {
+        id: "mine-17",
+        category: "product",
+        specialty: "mining",
+        module: "DL断面",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL52-i 的适用断面范围是多少？",
+        answer: "4×4-5.6×5.6",
+        answerLabel: "4 × 4 至 5.6 × 5.6 m",
+        aliases: ["4x4-5.6x5.6", "4×4-5.6×5.6", "4*4-5.6*5.6"],
+        placeholder: "输入断面范围",
+        explanation: "DL52-i 适用约 4 × 4 至 5.6 × 5.6 m。"
+      },
+      {
+        id: "mine-18",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL05 的孔径是多少 mm？",
+        answer: "76",
+        answerLabel: "76 mm",
+        aliases: ["76", "76mm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入孔径",
+        explanation: "DL05 的标准孔径为 76 mm。"
+      },
+      {
+        id: "mine-19",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL31 的孔径范围是多少 mm？",
+        answer: "64-102",
+        answerLabel: "64-102 mm",
+        aliases: ["64-102", "64~102", "64—102"],
+        placeholder: "输入孔径范围",
+        explanation: "DL31 的孔径范围为 64-102 mm。"
+      },
+      {
+        id: "mine-20",
+        category: "product",
+        specialty: "mining",
+        module: "DL参数",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DL30 的一次钻孔深度约为多少 m？",
+        answer: "20",
+        answerLabel: "20 m",
+        aliases: ["20", "20m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入孔深",
+        explanation: "DL30 为悬臂式全柴动力采矿台车，一次孔深约 20 m。"
+      },
+      {
+        id: "mine-21",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL22 断面宽度范围从 3.2 m 到 4.0 m，宽度差是多少 m？",
+        answer: "0.8",
+        answerLabel: "0.8 m",
+        aliases: ["0.8"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入差值",
+        explanation: "4.0 - 3.2 = 0.8 m。"
+      },
+      {
+        id: "mine-22",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL31 断面宽度范围从 4.0 m 到 5.9 m，宽度差是多少 m？",
+        answer: "1.9",
+        answerLabel: "1.9 m",
+        aliases: ["1.9"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入差值",
+        explanation: "5.9 - 4.0 = 1.9 m。"
+      },
+      {
+        id: "mine-23",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL52-i 断面宽度范围从 4.0 m 到 5.6 m，宽度差是多少 m？",
+        answer: "1.6",
+        answerLabel: "1.6 m",
+        aliases: ["1.6"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入差值",
+        explanation: "5.6 - 4.0 = 1.6 m。"
+      },
+      {
+        id: "mine-24",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL31 最大断面 5.9 × 5.9 m，面积是多少 m²？",
+        answer: "34.81",
+        answerLabel: "34.81 m²",
+        aliases: ["34.81"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "5.9 × 5.9 = 34.81 m²。"
+      },
+      {
+        id: "mine-25",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL52-i 最大断面 5.6 × 5.6 m，面积是多少 m²？",
+        answer: "31.36",
+        answerLabel: "31.36 m²",
+        aliases: ["31.36"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "5.6 × 5.6 = 31.36 m²。"
+      },
+      {
+        id: "mine-26",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL1 最大断面 4.3 × 4.3 m，面积是多少 m²？",
+        answer: "18.49",
+        answerLabel: "18.49 m²",
+        aliases: ["18.49"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "4.3 × 4.3 = 18.49 m²。"
+      },
+      {
+        id: "mine-27",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL05 最大断面 3.5 × 3.5 m，面积是多少 m²？",
+        answer: "12.25",
+        answerLabel: "12.25 m²",
+        aliases: ["12.25"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "3.5 × 3.5 = 12.25 m²。"
+      },
+      {
+        id: "mine-28",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL22 最大断面 4 × 4 m，面积是多少 m²？",
+        answer: "16",
+        answerLabel: "16 m²",
+        aliases: ["16"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "4 × 4 = 16 m²。"
+      },
+      {
+        id: "mine-29",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL30 最大断面 5 × 5 m，面积是多少 m²？",
+        answer: "25",
+        answerLabel: "25 m²",
+        aliases: ["25"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m²",
+        placeholder: "输入面积",
+        explanation: "5 × 5 = 25 m²。"
+      },
+      {
+        id: "mine-30",
+        category: "product",
+        specialty: "mining",
+        module: "DL计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DL52-i 最大孔深约 54 m，DL05 最大孔深约 20 m，两者相差多少 m？",
+        answer: "34",
+        answerLabel: "34 m",
+        aliases: ["34"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入差值",
+        explanation: "54 - 20 = 34 m。"
+      }
+    ];
+
+    questionBank.forEach((question) => {
+      question.type = question.type || "choice";
+      question.difficulty = question.difficulty || "basic";
+    });
+
+    const state = {
+      mode: "all",
+      count: 20,
+      session: [],
+      current: 0,
+      score: 0,
+      selected: null,
+      records: [],
+      answered: false
+    };
+
+    const modeNames = {
+      all: "综合考核",
+      trade: "外贸知识",
+      product: "鑫通产品",
+      development: "掘进钻车专项",
+      mining: "采矿台车专项"
+    };
+
+    const typeNames = {
+      choice: "单选",
+      fill: "填空",
+      calc: "计算",
+      judge: "判断",
+      short: "简答"
+    };
+
+    const elements = {
+      startScreen: document.getElementById("startScreen"),
+      quizScreen: document.getElementById("quizScreen"),
+      resultsScreen: document.getElementById("resultsScreen"),
+      bestBadge: document.getElementById("bestBadge"),
+      resetHistoryBtn: document.getElementById("resetHistoryBtn"),
+      tradeCount: document.getElementById("tradeCount"),
+      productCount: document.getElementById("productCount"),
+      totalCount: document.getElementById("totalCount"),
+      poolNote: document.getElementById("poolNote"),
+      selectionSummary: document.getElementById("selectionSummary"),
+      modeButtons: [...document.querySelectorAll("[data-mode]")],
+      countButtons: [...document.querySelectorAll("[data-count]")],
+      startBtn: document.getElementById("startBtn"),
+      quitBtn: document.getElementById("quitBtn"),
+      moduleChip: document.getElementById("moduleChip"),
+      questionCounter: document.getElementById("questionCounter"),
+      scoreBadge: document.getElementById("scoreBadge"),
+      progressTrack: document.getElementById("progressTrack"),
+      progressBar: document.getElementById("progressBar"),
+      categoryLabel: document.getElementById("categoryLabel"),
+      questionTitle: document.getElementById("questionTitle"),
+      options: document.getElementById("options"),
+      feedback: document.getElementById("feedback"),
+      feedbackTitle: document.getElementById("feedbackTitle"),
+      feedbackText: document.getElementById("feedbackText"),
+      answerHint: document.getElementById("answerHint"),
+      nextBtn: document.getElementById("nextBtn"),
+      resultTitle: document.getElementById("resultTitle"),
+      resultSummary: document.getElementById("resultSummary"),
+      resultPercent: document.getElementById("resultPercent"),
+      resultScore: document.getElementById("resultScore"),
+      retryBtn: document.getElementById("retryBtn"),
+      changeModeBtn: document.getElementById("changeModeBtn"),
+      breakdownList: document.getElementById("breakdownList"),
+      reviewCount: document.getElementById("reviewCount"),
+      reviewList: document.getElementById("reviewList")
+    };
+
+    const bestKey = "siton-quiz-best-v1";
+    const optionLetters = ["A", "B", "C", "D"];
+
+    function shuffle(items) {
+      const result = [...items];
+      for (let index = result.length - 1; index > 0; index -= 1) {
+        const swapIndex = Math.floor(Math.random() * (index + 1));
+        [result[index], result[swapIndex]] = [result[swapIndex], result[index]];
+      }
+      return result;
+    }
+
+    function getBest() {
+      try {
+        return Number(localStorage.getItem(bestKey)) || 0;
+      } catch {
+        return 0;
+      }
+    }
+
+    function setBest(percent) {
+      try {
+        const previous = getBest();
+        if (percent > previous) {
+          localStorage.setItem(bestKey, String(percent));
+        }
+      } catch {
+        // Best-score persistence is optional.
+      }
+      updateBestBadge();
+    }
+
+    function updateBestBadge() {
+      const best = getBest();
+      elements.bestBadge.textContent = best ? `最佳成绩 ${best}%` : "最佳成绩 --";
+    }
+
+    function bankForMode(mode) {
+      if (mode === "all") return questionBank;
+      if (mode === "development") {
+        return questionBank.filter((question) => question.specialty === "development");
+      }
+      if (mode === "mining") {
+        return questionBank.filter((question) => question.specialty === "mining");
+      }
+      return questionBank.filter((question) => question.category === mode);
+    }
+
+    function prepareQuestion(question) {
+      return {
+        ...question,
+        shuffledOptions: ["choice", "judge"].includes(question.type) ? shuffle(question.options) : []
+      };
+    }
+
+    function includeRequiredTypes(items, pool) {
+      const working = [...items];
+      const requiredTypes = ["fill", "calc"];
+      if (pool.some((question) => question.type === "judge")) requiredTypes.push("judge");
+      if (working.length >= 10 && pool.some((question) => question.type === "short")) {
+        requiredTypes.push("short");
+      }
+      requiredTypes.forEach((type) => {
+        if (working.some((question) => question.type === type)) return;
+        const usedIds = new Set(working.map((question) => question.id));
+        const candidate = shuffle(pool.filter((question) => question.type === type && !usedIds.has(question.id)))[0];
+        if (!candidate) return;
+        const replaceIndex = working.findLastIndex((question) => question.type === "choice");
+        working[replaceIndex >= 0 ? replaceIndex : working.length - 1] = candidate;
+      });
+      return working;
+    }
+
+    function buildSession() {
+      if (state.mode === "all") {
+        const half = state.count / 2;
+        const tradePool = questionBank.filter((question) => question.category === "trade");
+        const productPool = questionBank.filter((question) => question.category === "product");
+        const trade = includeRequiredTypes(shuffle(tradePool).slice(0, half), tradePool);
+        const product = includeRequiredTypes(shuffle(productPool).slice(0, half), productPool);
+        return shuffle([...trade, ...product]).map(prepareQuestion);
+      }
+      const pool = bankForMode(state.mode);
+      const selection = includeRequiredTypes(shuffle(pool).slice(0, state.count), pool);
+      return shuffle(selection).map(prepareQuestion);
+    }
+
+    function updateSetupUI() {
+      const tradeTotal = questionBank.filter((question) => question.category === "trade").length;
+      const productTotal = questionBank.filter((question) => question.category === "product").length;
+      elements.tradeCount.textContent = String(tradeTotal);
+      elements.productCount.textContent = String(productTotal);
+      elements.totalCount.textContent = String(questionBank.length);
+      elements.modeButtons.forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.mode === state.mode));
+      });
+      elements.countButtons.forEach((button) => {
+        button.setAttribute("aria-pressed", String(Number(button.dataset.count) === state.count));
+      });
+
+      if (state.mode === "all") {
+        elements.poolNote.textContent = "综合模式按外贸与产品各半抽取题目。";
+        elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · ${state.count} 题 · 外贸与产品各 ${state.count / 2} 题`;
+      } else if (state.mode === "development") {
+        elements.poolNote.textContent = "专项覆盖 DD 系列断面、参数、凿岩机和关键结构。";
+        elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · 随机 ${state.count} 题`;
+      } else if (state.mode === "mining") {
+        elements.poolNote.textContent = "专项覆盖 DL 系列采矿台车断面、孔深、杆库和凿岩机。";
+        elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · 随机 ${state.count} 题`;
+      } else {
+        elements.poolNote.textContent = state.mode === "trade"
+          ? "覆盖贸易术语、支付方式、单证物流和退税流程。"
+          : "覆盖产品系列、型号逻辑、技术参数和关键结构。";
+        elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · 随机 ${state.count} 题`;
+      }
+    }
+
+    function showScreen(screen) {
+      elements.startScreen.hidden = screen !== "start";
+      elements.quizScreen.hidden = screen !== "quiz";
+      elements.resultsScreen.hidden = screen !== "results";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function startQuiz() {
+      state.session = buildSession();
+      state.current = 0;
+      state.score = 0;
+      state.selected = null;
+      state.records = [];
+      state.answered = false;
+      showScreen("quiz");
+      renderQuestion();
+    }
+
+    function answerText(question) {
+      return question.answerLabel || question.answer || question.aliases?.[0] || "";
+    }
+
+    function normalizeTextAnswer(value) {
+      return String(value)
+        .normalize("NFKC")
+        .toLowerCase()
+        .replace(/\s+/g, "")
+        .replace(/[，,。.;；:："'“”‘’()（）]/g, "")
+        .replace(/[×＊*]/g, "x")
+        .replace(/[～~—–]/g, "-");
+    }
+
+    function parseNumericAnswer(value) {
+      const normalized = String(value)
+        .normalize("NFKC")
+        .replace(/,/g, "")
+        .replace(/，/g, "")
+        .replace(/[$€£¥￥]/g, "");
+      const match = normalized.match(/-?\d+(?:\.\d+)?/);
+      return match ? Number(match[0]) : Number.NaN;
+    }
+
+    function scoreShortAnswer(question, value) {
+      const normalizedValue = normalizeTextAnswer(value);
+      const groups = question.keywordGroups || [];
+      const matched = groups.filter((group) => (
+        group.some((keyword) => normalizedValue.includes(normalizeTextAnswer(keyword)))
+      ));
+      const threshold = question.keywordThreshold ?? Math.ceil(groups.length * 0.6);
+      return {
+        passed: groups.length > 0 && matched.length >= threshold,
+        matched: matched.length,
+        total: groups.length,
+        threshold,
+      };
+    }
+
+    function isCorrectAnswer(question, value) {
+      if (["choice", "judge"].includes(question.type)) return value === question.answer;
+      if (question.type === "short") return scoreShortAnswer(question, value).passed;
+      const candidates = [question.answer, ...(question.aliases || [])].filter(Boolean);
+      if (question.numeric) {
+        const numericValue = parseNumericAnswer(value);
+        if (!Number.isFinite(numericValue)) return false;
+        const tolerance = question.tolerance ?? 0.01;
+        return candidates.some((candidate) => {
+          const target = parseNumericAnswer(candidate);
+          return Number.isFinite(target) && Math.abs(numericValue - target) <= tolerance;
+        });
+      }
+      const normalizedValue = normalizeTextAnswer(value);
+      return candidates.some((candidate) => normalizeTextAnswer(candidate) === normalizedValue);
+    }
+
+    function renderChoiceQuestion(question) {
+      elements.answerHint.textContent = question.type === "judge"
+        ? "选择正确或错误后显示解析"
+        : "选择答案后显示解析";
+      elements.options.innerHTML = "";
+      question.shuffledOptions.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "option";
+        button.dataset.option = option;
+        button.innerHTML = `
+          <span class="option-letter">${optionLetters[index]}</span>
+          <span class="option-text"></span>
+          <span class="option-status"></span>
+        `;
+        button.querySelector(".option-text").textContent = option;
+        button.addEventListener("click", () => submitAnswer(option));
+        elements.options.appendChild(button);
+      });
+    }
+
+    function renderInputQuestion(question) {
+      const isShort = question.type === "short";
+      elements.answerHint.textContent = question.type === "calc"
+        ? "填写计算结果后提交"
+        : isShort
+          ? "填写关键要点后提交，系统按关键词判分"
+          : "填写答案后提交";
+      elements.options.innerHTML = "";
+      const form = document.createElement("form");
+      form.className = "answer-form";
+      form.innerHTML = `
+        <div class="answer-field">
+          <label for="typedAnswer">${question.type === "calc" ? "计算结果" : isShort ? "简答要点" : "填写答案"}</label>
+          <div class="answer-input-wrap${isShort ? " is-textarea" : ""}" id="answerInputWrap">
+            ${isShort
+              ? '<textarea class="answer-input" id="typedAnswer" autocomplete="off" spellcheck="false" required></textarea>'
+              : '<input class="answer-input" id="typedAnswer" type="text" autocomplete="off" spellcheck="false" required>'}
+            <span class="answer-unit"></span>
+          </div>
+        </div>
+        <button class="submit-answer" type="submit">提交答案</button>
+      `;
+      const input = form.querySelector("#typedAnswer");
+      input.placeholder = question.placeholder || "输入答案";
+      if (!isShort) {
+        input.setAttribute("inputmode", question.numeric ? "decimal" : "text");
+      }
+      const unit = form.querySelector(".answer-unit");
+      unit.textContent = question.unit || "";
+      unit.hidden = !question.unit;
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const value = input.value.trim();
+        if (!value) {
+          input.focus();
+          return;
+        }
+        submitAnswer(value);
+      });
+      elements.options.appendChild(form);
+    }
+
+    function renderQuestion() {
+      const question = state.session[state.current];
+      state.selected = null;
+      state.answered = false;
+
+      elements.moduleChip.textContent = `${question.module} · ${typeNames[question.type]}`;
+      elements.questionCounter.textContent = `${state.current + 1} / ${state.session.length}`;
+      elements.scoreBadge.textContent = `${state.score} 分`;
+      elements.categoryLabel.textContent = question.category === "trade" ? "外贸知识" : "鑫通产品";
+      elements.questionTitle.textContent = question.question;
+      elements.feedback.hidden = true;
+      elements.nextBtn.disabled = true;
+      elements.nextBtn.innerHTML = state.current === state.session.length - 1
+        ? `查看结果 <i data-lucide="chart-no-axes-column" aria-hidden="true"></i>`
+        : `下一题 <i data-lucide="arrow-right" aria-hidden="true"></i>`;
+      elements.options.innerHTML = "";
+
+      if (["choice", "judge"].includes(question.type)) {
+        renderChoiceQuestion(question);
+      } else {
+        renderInputQuestion(question);
+      }
+
+      updateProgress();
+      refreshIcons();
+      window.setTimeout(() => {
+        const target = elements.options.querySelector("button, input");
+        if (target) target.focus({ preventScroll: true });
+      }, 40);
+    }
+
+    function submitAnswer(userAnswer) {
+      if (state.answered) return;
+      const question = state.session[state.current];
+      const shortResult = question.type === "short"
+        ? scoreShortAnswer(question, userAnswer)
+        : null;
+      const correct = isCorrectAnswer(question, userAnswer);
+      state.selected = userAnswer;
+      state.answered = true;
+      if (correct) state.score += 1;
+
+      state.records.push({
+        question,
+        selected: userAnswer,
+        correct,
+        selectedIndex: state.current
+      });
+
+      if (["choice", "judge"].includes(question.type)) {
+        [...elements.options.querySelectorAll("button")].forEach((button) => {
+          button.disabled = true;
+          const option = button.dataset.option;
+          const status = button.querySelector(".option-status");
+          if (option === question.answer) {
+            button.classList.add("is-correct");
+            status.textContent = "正确答案";
+          }
+          if (option === userAnswer && !correct) {
+            button.classList.add("is-wrong");
+            status.textContent = "你的选择";
+          }
+        });
+      } else {
+        const input = elements.options.querySelector("#typedAnswer");
+        const submit = elements.options.querySelector(".submit-answer");
+        const inputWrap = elements.options.querySelector("#answerInputWrap");
+        if (input) input.disabled = true;
+        if (submit) submit.disabled = true;
+        if (inputWrap) inputWrap.classList.add(correct ? "is-correct" : "is-wrong");
+      }
+
+      elements.scoreBadge.textContent = `${state.score} 分`;
+      elements.feedback.hidden = false;
+      elements.feedbackTitle.textContent = correct ? "回答正确" : "回答错误";
+      elements.feedbackTitle.style.color = correct ? "var(--success)" : "var(--danger)";
+      elements.feedbackText.textContent = question.type === "short" && shortResult
+        ? `${question.explanation} 命中 ${shortResult.matched}/${shortResult.total} 个关键点，通过线 ${shortResult.threshold}。${correct ? "" : ` 参考要点：${answerText(question)}。`}`
+        : correct
+          ? question.explanation
+          : `${question.explanation} 正确答案：${answerText(question)}。`;
+      elements.answerHint.textContent = correct
+        ? "已计入本次得分"
+        : `正确答案：${answerText(question)}`;
+      elements.nextBtn.disabled = false;
+      elements.nextBtn.focus({ preventScroll: true });
+    }
+
+    function nextQuestion() {
+      if (!state.answered) return;
+      if (state.current === state.session.length - 1) {
+        showResults();
+        return;
+      }
+      state.current += 1;
+      renderQuestion();
+    }
+
+    function updateProgress() {
+      const percent = Math.round((state.current / state.session.length) * 100);
+      elements.progressBar.style.width = `${percent}%`;
+      elements.progressTrack.setAttribute("aria-valuenow", String(percent));
+    }
+
+    function showResults() {
+      const total = state.session.length;
+      const percent = Math.round((state.score / total) * 100);
+      const wrongRecords = state.records.filter((record) => !record.correct);
+
+      setBest(percent);
+      showScreen("results");
+      elements.resultPercent.textContent = `${percent}%`;
+      elements.resultScore.textContent = `${state.score} / ${total}`;
+
+      if (percent >= 90) {
+        elements.resultTitle.textContent = "掌握扎实";
+        elements.resultSummary.textContent = `${modeNames[state.mode]}已完成。术语、参数和关键判断均达到较高掌握度。`;
+      } else if (percent >= 75) {
+        elements.resultTitle.textContent = "基础合格";
+        elements.resultSummary.textContent = `${modeNames[state.mode]}已完成。主要知识已掌握，建议复盘错题中的边界条件和型号差异。`;
+      } else if (percent >= 60) {
+        elements.resultTitle.textContent = "需要复习";
+        elements.resultSummary.textContent = `${modeNames[state.mode]}已完成。建议重点回看错题所在模块后再测一次。`;
+      } else {
+        elements.resultTitle.textContent = "重点补强";
+        elements.resultSummary.textContent = `${modeNames[state.mode]}已完成。当前知识掌握不稳定，建议按模块重新学习后再测。`;
+      }
+
+      renderBreakdown();
+      renderReview(wrongRecords);
+      refreshIcons();
+    }
+
+    function renderBreakdown() {
+      const modules = [...new Set(state.session.map((question) => question.module))];
+      elements.breakdownList.innerHTML = "";
+      modules.forEach((module) => {
+        const records = state.records.filter((record) => record.question.module === module);
+        const correct = records.filter((record) => record.correct).length;
+        const percent = records.length ? Math.round((correct / records.length) * 100) : 0;
+        const row = document.createElement("div");
+        row.className = "breakdown-row";
+        row.innerHTML = `
+          <span class="breakdown-label"></span>
+          <div class="breakdown-track" role="progressbar" aria-label="${module}得分" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}">
+            <div class="breakdown-fill" style="width:${percent}%"></div>
+          </div>
+          <span class="breakdown-value">${correct}/${records.length}</span>
+        `;
+        row.querySelector(".breakdown-label").textContent = module;
+        elements.breakdownList.appendChild(row);
+      });
+    }
+
+    function renderReview(wrongRecords) {
+      elements.reviewList.innerHTML = "";
+      elements.reviewCount.textContent = wrongRecords.length ? `${wrongRecords.length} 题待复盘` : "本次无错题";
+
+      if (!wrongRecords.length) {
+        const empty = document.createElement("div");
+        empty.className = "empty-review";
+        empty.textContent = "本次全部答对。";
+        elements.reviewList.appendChild(empty);
+        return;
+      }
+
+      wrongRecords.forEach((record) => {
+        const item = document.createElement("article");
+        item.className = "review-item";
+        item.innerHTML = `
+          <h3 class="review-question"></h3>
+          <div class="review-answer">
+            <span>你的答案：<strong class="review-selected"></strong></span>
+            <span>正确答案：<strong class="review-correct"></strong></span>
+          </div>
+          <p class="review-explanation"></p>
+        `;
+        item.querySelector(".review-question").textContent = record.question.question;
+        item.querySelector(".review-selected").textContent = record.selected;
+        item.querySelector(".review-correct").textContent = answerText(record.question);
+        item.querySelector(".review-explanation").textContent = record.question.explanation;
+        elements.reviewList.appendChild(item);
+      });
+    }
+
+    function resetToStart() {
+      showScreen("start");
+      updateSetupUI();
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
+        window.lucide.createIcons({ attrs: { width: 16, height: 16 } });
+      }
+    }
+
+    elements.modeButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        state.mode = button.dataset.mode;
+        updateSetupUI();
+      });
+    });
+
+    elements.countButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        state.count = Number(button.dataset.count);
+        updateSetupUI();
+      });
+    });
+
+    elements.startBtn.addEventListener("click", startQuiz);
+    elements.nextBtn.addEventListener("click", nextQuestion);
+    elements.retryBtn.addEventListener("click", startQuiz);
+    elements.changeModeBtn.addEventListener("click", resetToStart);
+
+    elements.quitBtn.addEventListener("click", () => {
+      const answeredCount = state.records.length;
+      if (answeredCount && !window.confirm("退出本次考核？当前作答不会计分。")) return;
+      resetToStart();
+    });
+
+    elements.resetHistoryBtn.addEventListener("click", () => {
+      if (!getBest()) return;
+      if (!window.confirm("清除最佳成绩记录？")) return;
+      try {
+        localStorage.removeItem(bestKey);
+      } catch {
+        // Ignore unavailable storage.
+      }
+      updateBestBadge();
+    });
+
+    updateSetupUI();
+    updateBestBadge();
+    refreshIcons();
+  </script>
+  <script src="assets/lucide.min.js" onload="window.lucide && window.lucide.createIcons({ attrs: { width: 16, height: 16 } })"></script>
+</body>
+</html>
