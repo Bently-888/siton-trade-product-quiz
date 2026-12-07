@@ -294,7 +294,7 @@
 
     .segmented {
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 6px;
       padding: 5px;
       border: 1px solid var(--line);
@@ -1136,6 +1136,10 @@
                 <button class="segment-button" data-mode="mining" type="button" aria-pressed="false">
                   <i data-lucide="drill" aria-hidden="true"></i>
                   采矿台车
+                </button>
+                <button class="segment-button" data-mode="dd10" type="button" aria-pressed="false">
+                  <i data-lucide="badge-check" aria-hidden="true"></i>
+                  DD10 专属
                 </button>
               </div>
             </div>
@@ -4372,6 +4376,466 @@
         unit: "m",
         placeholder: "输入差值",
         explanation: "54 - 20 = 34 m。"
+      },
+      {
+        id: "dd10-01",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10定位",
+        difficulty: "advanced",
+        question: "DD10 矿用液压掘进钻车的核心产品定位是什么？",
+        options: [
+          "面向狭小巷道的迷你型全液压掘进钻车",
+          "大型露天顶锤钻机",
+          "中深孔采矿台车",
+          "湿喷混凝土台车"
+        ],
+        answer: "面向狭小巷道的迷你型全液压掘进钻车",
+        explanation: "DD10 专为狭小断面矿山设计，属于紧凑型矿用液压掘进钻车。"
+      },
+      {
+        id: "dd10-02",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10选型",
+        difficulty: "advanced",
+        question: "客户巷道断面约 2.2 × 2.2 m，需要小型掘进炮孔台车。优先建议哪个型号？",
+        options: ["DD10", "DD31", "DL22", "DD42"],
+        answer: "DD10",
+        explanation: "DD10 适用 1.9 × 1.9 至 3 × 3 m，适合该狭小巷道断面。"
+      },
+      {
+        id: "dd10-03",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10底盘",
+        difficulty: "advanced",
+        question: "DD10 的内侧转弯半径约为多少？",
+        options: ["1.65 m", "2.255 m", "3.0 m", "4.9 m"],
+        answer: "2.255 m",
+        explanation: "DD10 内侧转弯半径约 2.255 m，外侧约 4.9 m。"
+      },
+      {
+        id: "dd10-04",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10动力",
+        difficulty: "advanced",
+        question: "DD10 的行走动力和底盘形式是什么？",
+        options: [
+          "柴油机供行走，四轮四驱、铰接底盘",
+          "纯电池驱动，履带底盘",
+          "电缆卷筒供电，轨轮底盘",
+          "单轮驱动，刚性底盘"
+        ],
+        answer: "柴油机供行走，四轮四驱、铰接底盘",
+        explanation: "DD10 采用柴油机供行走、四轮四驱和铰接式底盘。"
+      },
+      {
+        id: "dd10-05",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10电气",
+        difficulty: "advanced",
+        question: "DD10 的主电机功率是多少？",
+        options: ["30 kW", "37 kW", "55 kW", "62 kW"],
+        answer: "55 kW",
+        explanation: "DD10 总装机功率约 62 kW，其中主电机功率 55 kW。"
+      },
+      {
+        id: "dd10-06",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10空压机",
+        difficulty: "advanced",
+        question: "DD10 所配滑片式空压机的最大排量是多少？",
+        options: ["0.5 m³/min", "0.7 m³/min", "1.6 m³/min", "3.0 m³/min"],
+        answer: "0.7 m³/min",
+        explanation: "DD10 配置马泰滑片式空压机，最大排量 0.7 m³/min，工作压力 8 bar。"
+      },
+      {
+        id: "dd10-07",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10钻臂",
+        difficulty: "advanced",
+        question: "DD10 的推进补偿行程是多少？",
+        options: ["480 mm", "900 mm", "1250 mm", "1500 mm"],
+        answer: "1500 mm",
+        explanation: "DD10 的推进补偿行程为 1500 mm，钻臂伸缩行程为 900 mm。"
+      },
+      {
+        id: "dd10-08",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10推进梁",
+        difficulty: "advanced",
+        question: "DD10 可配置哪两种推进梁型号？",
+        options: ["TF-10L 和 TF-12L", "BU25K 和 BUS14Q", "TF1838-12 和 TF1838-16", "BK25 和 BK28"],
+        answer: "TF-10L 和 TF-12L",
+        explanation: "DD10 可配置 TF-10L 或 TF-12L 推进梁。"
+      },
+      {
+        id: "dd10-09",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10凿岩机",
+        difficulty: "advanced",
+        question: "DD10 可配置哪些液压凿岩机型号？",
+        options: ["A18D/L 或 A22D", "S14B/D 或 S25D/L", "A20A 或 A25A", "仅 A18D/L"],
+        answer: "A18D/L 或 A22D",
+        explanation: "DD10 可配置 A18D/L 18 kW 或 A22D 22 kW 凿岩机。"
+      },
+      {
+        id: "dd10-10",
+        category: "trade",
+        specialty: "dd10",
+        module: "DD10贸易",
+        difficulty: "advanced",
+        question: "出口一台 DD10，卖方负责海运费并按最低要求投保，应选择哪个贸易术语？",
+        options: ["EXW", "FOB", "CIF", "DAP"],
+        answer: "CIF",
+        explanation: "CIF 下卖方支付海运费并安排最低险别保险，风险仍在装运港货物装上船时转移。"
+      },
+      {
+        id: "dd10-11",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10尺寸",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 的整机长度约为多少 m？",
+        answer: "8.547",
+        answerLabel: "8.547 m",
+        aliases: ["8.547", "8547mm", "8.547m"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入整机长度",
+        explanation: "DD10 外形尺寸为 8547 × 1300 × 1650/2000 mm，长度约 8.547 m。"
+      },
+      {
+        id: "dd10-12",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10尺寸",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 的最低整机高度约为多少 m？",
+        answer: "1.65",
+        answerLabel: "1.65 m",
+        aliases: ["1.65", "1650mm", "1.65m"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入最低高度",
+        explanation: "DD10 最低高度约 1.65 m，带顶棚时高度约 2.0 m。"
+      },
+      {
+        id: "dd10-13",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10重量",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 的整机重量约为多少 t？",
+        answer: "8.5",
+        answerLabel: "8.5 t",
+        aliases: ["8.5", "8500kg", "8.5t"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "t",
+        placeholder: "输入整机重量",
+        explanation: "DD10 总重约 8500 kg，即 8.5 t。"
+      },
+      {
+        id: "dd10-14",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10底盘",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 的最大行走速度是多少 km/h？",
+        answer: "8.5",
+        answerLabel: "8.5 km/h",
+        aliases: ["8.5", "8.5km/h"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "km/h",
+        placeholder: "输入行走速度",
+        explanation: "DD10 行走速度约 8.5 km/h，最大爬坡能力 14°。"
+      },
+      {
+        id: "dd10-15",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10液压",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 液压系统的最大系统压力是多少 bar？",
+        answer: "230",
+        answerLabel: "230 bar",
+        aliases: ["230", "230bar"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "bar",
+        placeholder: "输入系统压力",
+        explanation: "DD10 最大系统压力 230 bar，液压油箱容积 160 L。"
+      },
+      {
+        id: "dd10-16",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10水系统",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 水泵电机的功率是多少 kW？",
+        answer: "3",
+        answerLabel: "3 kW",
+        aliases: ["3", "3kW"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入水泵功率",
+        explanation: "DD10 配离心式水泵，电机功率 3 kW，最大流量 80 L/min。"
+      },
+      {
+        id: "dd10-17",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10底盘",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 的燃油箱容积是多少 L？",
+        answer: "52",
+        answerLabel: "52 L",
+        aliases: ["52", "52L"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "L",
+        placeholder: "输入燃油箱容积",
+        explanation: "DD10 燃油箱容积 52 L，蓄电池为 1×12V 120Ah。"
+      },
+      {
+        id: "dd10-18",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10推进梁",
+        type: "fill",
+        difficulty: "advanced",
+        question: "TF-10L 推进梁可配钻杆长度是多少 mm？",
+        answer: "3090",
+        answerLabel: "3090 mm",
+        aliases: ["3090", "3090mm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入钻杆长度",
+        explanation: "TF-10L 总长 4699 mm，钻杆长度 3090 mm，钻孔深度 2760 mm。"
+      },
+      {
+        id: "dd10-19",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10推进梁",
+        type: "fill",
+        difficulty: "advanced",
+        question: "TF-12L 推进梁的钻孔深度是多少 mm？",
+        answer: "3355",
+        answerLabel: "3355 mm",
+        aliases: ["3355", "3355mm"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入钻孔深度",
+        explanation: "TF-12L 总长 5315 mm，钻杆长度 3700 mm，钻孔深度 3355 mm。"
+      },
+      {
+        id: "dd10-20",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10动力",
+        type: "fill",
+        difficulty: "advanced",
+        question: "DD10 主电机的额定扭矩是多少 N·m？",
+        answer: "156",
+        answerLabel: "156 N·m",
+        aliases: ["156", "156Nm", "156N·m"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "N·m",
+        placeholder: "输入额定扭矩",
+        explanation: "DD10 主电机额定扭矩 156 N·m，最大扭矩 240 N·m。"
+      },
+      {
+        id: "dd10-21",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 内侧转弯半径 2.255 m，对应的内侧转弯直径是多少 m？",
+        answer: "4.51",
+        answerLabel: "4.51 m",
+        aliases: ["4.51"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入直径",
+        explanation: "直径 = 2 × 半径 = 2 × 2.255 = 4.51 m。"
+      },
+      {
+        id: "dd10-22",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 外侧转弯半径 4.9 m，对应的外侧转弯直径是多少 m？",
+        answer: "9.8",
+        answerLabel: "9.8 m",
+        aliases: ["9.8"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m",
+        placeholder: "输入直径",
+        explanation: "4.9 × 2 = 9.8 m。"
+      },
+      {
+        id: "dd10-23",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "2 台 DD10 前后排列，不计间距，总长约多少 m？",
+        answer: "17.094",
+        answerLabel: "17.094 m",
+        aliases: ["17.094"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入总长度",
+        explanation: "单台长度 8.547 m，2 × 8.547 = 17.094 m。"
+      },
+      {
+        id: "dd10-24",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "TF-10L 推进梁总长 4699 mm，合多少 m？",
+        answer: "4.699",
+        answerLabel: "4.699 m",
+        aliases: ["4.699"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入长度",
+        explanation: "4699 mm ÷ 1000 = 4.699 m。"
+      },
+      {
+        id: "dd10-25",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "TF-12L 推进梁总长 5315 mm，合多少 m？",
+        answer: "5.315",
+        answerLabel: "5.315 m",
+        aliases: ["5.315"],
+        numeric: true,
+        tolerance: 0.001,
+        unit: "m",
+        placeholder: "输入长度",
+        explanation: "5315 mm ÷ 1000 = 5.315 m。"
+      },
+      {
+        id: "dd10-26",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "TF-12L 钻孔深度 3355 mm，TF-10L 钻孔深度 2760 mm，相差多少 mm？",
+        answer: "595",
+        answerLabel: "595 mm",
+        aliases: ["595"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入差值",
+        explanation: "3355 - 2760 = 595 mm。"
+      },
+      {
+        id: "dd10-27",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "TF-12L 钻杆长度 3700 mm，TF-10L 钻杆长度 3090 mm，相差多少 mm？",
+        answer: "610",
+        answerLabel: "610 mm",
+        aliases: ["610"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "mm",
+        placeholder: "输入差值",
+        explanation: "3700 - 3090 = 610 mm。"
+      },
+      {
+        id: "dd10-28",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 空压机最大排量 0.7 m³/min，连续 60 分钟的理论排气量是多少 m³？",
+        answer: "42",
+        answerLabel: "42 m³",
+        aliases: ["42"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³",
+        placeholder: "输入理论排气量",
+        explanation: "0.7 × 60 = 42 m³。"
+      },
+      {
+        id: "dd10-29",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 水泵最大流量 80 L/min，连续 60 分钟的理论供水量是多少 m³？",
+        answer: "4.8",
+        answerLabel: "4.8 m³",
+        aliases: ["4.8"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "m³",
+        placeholder: "输入理论供水量",
+        explanation: "80 × 60 = 4800 L = 4.8 m³。"
+      },
+      {
+        id: "dd10-30",
+        category: "product",
+        specialty: "dd10",
+        module: "DD10计算",
+        type: "calc",
+        difficulty: "advanced",
+        question: "DD10 总装机功率约 62 kW，主电机功率 55 kW，其余辅助功率合计约多少 kW？",
+        answer: "7",
+        answerLabel: "7 kW",
+        aliases: ["7"],
+        numeric: true,
+        tolerance: 0.01,
+        unit: "kW",
+        placeholder: "输入辅助功率",
+        explanation: "62 - 55 = 7 kW。"
       }
     ];
 
@@ -4396,7 +4860,8 @@
       trade: "外贸知识",
       product: "鑫通产品",
       development: "掘进钻车专项",
-      mining: "采矿台车专项"
+      mining: "采矿台车专项",
+      dd10: "DD10 专属"
     };
 
     const typeNames = {
@@ -4491,6 +4956,9 @@
       if (mode === "mining") {
         return questionBank.filter((question) => question.specialty === "mining");
       }
+      if (mode === "dd10") {
+        return questionBank.filter((question) => question.specialty === "dd10");
+      }
       return questionBank.filter((question) => question.category === mode);
     }
 
@@ -4554,6 +5022,9 @@
         elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · 随机 ${state.count} 题`;
       } else if (state.mode === "mining") {
         elements.poolNote.textContent = "专项覆盖 DL 系列采矿台车断面、孔深、杆库和凿岩机。";
+        elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · 随机 ${state.count} 题`;
+      } else if (state.mode === "dd10") {
+        elements.poolNote.textContent = "专属覆盖 DD10 断面、外形、动力、液压、钻臂、推进梁和凿岩机。";
         elements.selectionSummary.innerHTML = `<strong>${modeNames[state.mode]}</strong> · 随机 ${state.count} 题`;
       } else {
         elements.poolNote.textContent = state.mode === "trade"
